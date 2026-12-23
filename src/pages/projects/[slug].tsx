@@ -8,10 +8,6 @@ import {
 'lucide-react';
 import { projects } from 'virtual:content';
 import { ContentListContext } from '@airo/content';
-import VideoUploadPrompt from '@/components/VideoUploadPrompt';
-import CaptionEditor from '@/components/CaptionEditor';
-import VideoCaptionEditor from '@/components/VideoCaptionEditor';
-import FinalReflectionEditor from '@/components/FinalReflectionEditor';
 
 // ── Slide transition variants ─────────────────────────────────────────────────
 const slideVariants = {
@@ -109,11 +105,11 @@ export default function ProjectDetailPage() {
   const project = projects.find((p) => p.slug === slug);
   const [activePhotoIndices, setActivePhotoIndices] = useState<Record<string, number>>({});
   // key: "projId-sectionId-photoId", value: live caption text (updated on save without page reload)
-  const [liveCaptions, setLiveCaptions] = useState<Record<string, string>>({});
+  const liveCaptions: Record<string, string> = {};
   // key: "projId-sectionId", value: live video caption (updated on save without page reload)
-  const [liveVideoCaptions, setLiveVideoCaptions] = useState<Record<string, string>>({});
+  const liveVideoCaptions: Record<string, string> = {};
   // key: projId, value: live final reflection
-  const [liveReflections, setLiveReflections] = useState<Record<string, string>>({});
+  const liveReflections: Record<string, string> = {};
 
   if (!project) {
     return (
@@ -273,14 +269,8 @@ export default function ProjectDetailPage() {
                           const _photoId = String(photo.id);
                           const captionKey = _projId + '-' + _sectionId + '-' + _photoId;
                           const liveCaption = liveCaptions[captionKey] ?? photo.caption ?? '';
-                          return (
-                            <CaptionEditor
-                              key={captionKey}
-                              projectId={_projId}
-                              sectionId={_sectionId}
-                              photoId={_photoId}
-                              initialCaption={liveCaption}
-                              onSaved={(newCaption) => setLiveCaptions((prev) => ({ ...prev, [captionKey]: newCaption }))} />);
+                          return liveCaption ? (
+                            <p className="text-sm text-muted-foreground leading-snug">{liveCaption}</p>) : null;
 
 
                         })()}
@@ -291,9 +281,7 @@ export default function ProjectDetailPage() {
                             </p>
                         }
 
-                          {(!sec.videoUrl || sec.videoUrl.trim() === '') &&
-                        <VideoUploadPrompt sectionKey={proj.id + '::' + section.id} />
-                        }
+                          
 
                           {sec.videoUrl && sec.videoUrl.trim() !== '' &&
                         <div className="flex flex-col gap-3 mt-6">
@@ -318,15 +306,8 @@ export default function ProjectDetailPage() {
                                 const _vSectionId = String(section.id);
                                 const vKey = _vProjId + '-' + _vSectionId;
                                 const liveVCaption = liveVideoCaptions[vKey] ?? sec.videoCaption ?? '';
-                                return (
-                                  <VideoCaptionEditor
-                                    key={vKey}
-                                    projectId={_vProjId}
-                                    sectionId={_vSectionId}
-                                    initialCaption={liveVCaption}
-                                    onSaved={(c) => setLiveVideoCaptions(prev => ({ ...prev, [vKey]: c }))}
-                                  />
-                                );
+                                return liveVCaption ? (
+                                  <p className="text-sm text-muted-foreground leading-snug">{liveVCaption}</p>) : null;
                               })()}
                             </div>
                         }
@@ -363,13 +344,7 @@ export default function ProjectDetailPage() {
                     <video src={_svUrl} controls className="absolute inset-0 w-full h-full object-contain" />
                   }
                 </div>
-                <VideoCaptionEditor
-                  key={_svProjId + '-standalone'}
-                  projectId={_svProjId}
-                  sectionId="standalone"
-                  initialCaption={liveVCaption}
-                  onSaved={(c) => setLiveVideoCaptions(prev => ({ ...prev, [_svProjId + '-standalone']: c }))}
-                />
+                {liveVCaption ? <p className="text-sm text-muted-foreground leading-snug">{liveVCaption}</p> : null}
               </div>
             </section>
           );
@@ -396,14 +371,18 @@ export default function ProjectDetailPage() {
             {(() => {
               const _rProjId = String(project.id);
               const liveRef = liveReflections[_rProjId] ?? (project as typeof project & { finalReflection?: string }).finalReflection ?? '';
-              return (
-                <FinalReflectionEditor
-                  key={_rProjId}
-                  projectId={_rProjId}
-                  initialReflection={liveRef}
-                  onSaved={(ref) => setLiveReflections(prev => ({ ...prev, [_rProjId]: ref }))}
-                />
-              );
+              return liveRef.trim() !== '' ? (
+                <section className="mt-16 border-t border-border pt-10">
+                  <div className="flex items-center gap-3 mb-6">
+                    <span className="text-xs tracking-[0.2em] uppercase text-primary" style={{ fontFamily: 'JetBrains Mono, monospace' }}>
+                      {'// FINAL_REFLECTION'}
+                    </span>
+                  </div>
+                  <div className="border-l-2 border-primary/40 pl-5">
+                    <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-wrap" style={{ fontFamily: 'Inter, sans-serif' }}>{liveRef}</p>
+                  </div>
+                </section>
+              ) : null;
             })()}
           </div>
         </section>
