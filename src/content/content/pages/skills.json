@@ -1,0 +1,147 @@
+{
+  "hero": {
+    "eyebrow": "// TECHNICAL_SKILLS",
+    "heading": "Skills & Tools",
+    "subheading": "A hands-on toolkit built through coursework, independent projects, and real fabrication work."
+  },
+  "categories": [
+    {
+      "id": "design",
+      "label": "Design & Analysis",
+      "icon": "Cpu",
+      "skills": [
+        {
+          "id": "solidworks",
+          "name": "SolidWorks",
+          "detail": "3D CAD Modeling"
+        },
+        {
+          "id": "matlab",
+          "name": "MicroPython",
+          "detail": "Analysis &        Scripting"
+        },
+        {
+          "id": "excel",
+          "name": "Microsoft Excel",
+          "detail": "Data & Calculations"
+        },
+        {
+          "id": "prototyping",
+          "name": "Prototyping",
+          "detail": "Rapid Iteration"
+        },
+        {
+          "id": "testing",
+          "name": "Performance Testing",
+          "detail": "Validation & Measurement"
+        }
+      ]
+    },
+    {
+      "id": "fabrication",
+      "label": "Fabrication",
+      "icon": "Wrench",
+      "skills": [
+        {
+          "id": "welding",
+          "name": "Welding",
+          "detail": "MIG / Custom Fabrication"
+        },
+        {
+          "id": "machining",
+          "name": "Machining",
+          "detail": "Mill, Lathe, Drill Press"
+        },
+        {
+          "id": "3dprint",
+          "name": "3D Printing",
+          "detail": "FDM Prototyping"
+        },
+        {
+          "id": "custom-fab",
+          "name": "Custom Fabrication",
+          "detail": "Frame & Structural Work"
+        },
+        {
+          "id": "hand-tools",
+          "name": "Hand & Power Tools",
+          "detail": "General Shop Work"
+        }
+      ]
+    },
+    {
+      "id": "electromechanical",
+      "label": "Electromechanical",
+      "icon": "Zap",
+      "skills": [
+        {
+          "id": "rpi",
+          "name": "Raspberry Pi Pico",
+          "detail": "Embedded Programming"
+        },
+        {
+          "id": "motor-control",
+          "name": "Motor Control",
+          "detail": "Drive & Speed Control"
+        },
+        {
+          "id": "sensors",
+          "name": "Sensor Integration",
+          "detail": "Input & Feedback Systems"
+        },
+        {
+          "id": "wiring",
+          "name": "Wiring",
+          "detail": "Custom Harnesses & Circuits"
+        },
+        {
+          "id": "ac-rect",
+          "name": "AC Rectification",
+          "detail": "Generator Output Testing"
+        },
+        {
+          "id": "load-test",
+          "name": "Load Testing",
+          "detail": "Electrical Validation"
+        }
+      ]
+    }
+  ],
+  "coursework": {
+    "heading": "Relevant Coursework",
+    "items": [
+      {
+        "id": "materials",
+        "name": "Materials Science"
+      },
+      {
+        "id": "solidworks-course",
+        "name": "SolidWorks Design"
+      },
+      {
+        "id": "circuits",
+        "name": "Electrical Circuits"
+      },
+      {
+        "id": "physics1",
+        "name": "Physics I"
+      },
+      {
+        "id": "physics2",
+        "name": "Physics II"
+      },
+      {
+        "id": "calc1",
+        "name": "Calculus I"
+      },
+      {
+        "id": "calc2",
+        "name": "Calculus II"
+      },
+      {
+        "id": "calc3",
+        "name": "Calculus III"
+      }
+    ]
+  }
+}

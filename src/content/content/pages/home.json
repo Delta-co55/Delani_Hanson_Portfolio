@@ -1,0 +1,146 @@
+{
+  "hero": {
+    "eyebrow": "// PORTFOLIO_v2.0",
+    "name1": "DELANI",
+    "name2": "HANSON",
+    "subtitle": "Mechanical & Aerospace Engineer",
+    "description": "Designing propulsion systems, autonomous vehicles, and precision structures that operate at the edge of what's possible.",
+    "ctaPrimary": "View Projects",
+    "ctaSecondary": "Download Resume",
+    "statusLabel": "// STATUS",
+    "statusValue": "AVAILABLE FOR HIRE"
+  },
+  "projects": {
+    "eyebrow": "// SELECTED_WORK",
+    "heading": "Featured Projects",
+    "viewAll": "View All Projects",
+    "items": [
+      {
+        "id": "proj-1",
+        "title": "Liquid Propellant Engine Design",
+        "description": "Full-cycle design and analysis of a bipropellant rocket engine, including combustion chamber geometry, nozzle optimization, and thrust vector control.",
+        "tags": [
+          "CFD",
+          "Thermodynamics",
+          "CAD",
+          "MATLAB"
+        ],
+        "image": "/airo-assets/images/projects/liquid-propellant-engine"
+      },
+      {
+        "id": "proj-2",
+        "title": "Autonomous UAV Navigation System",
+        "description": "Developed onboard navigation algorithms for GPS-denied environments using sensor fusion, LiDAR mapping, and real-time path planning.",
+        "tags": [
+          "Python",
+          "ROS",
+          "Avionics",
+          "Embedded"
+        ],
+        "image": "/airo-assets/images/projects/uav-navigation"
+      },
+      {
+        "id": "proj-3",
+        "title": "CNC Machined Structural Component",
+        "description": "Designed and manufactured a flight-critical structural bracket using topology optimization, FEA validation, and 5-axis CNC machining.",
+        "tags": [
+          "SolidWorks",
+          "FEA",
+          "CAD/CAM",
+          "GD&T"
+        ],
+        "image": "/airo-assets/images/projects/cnc-structural"
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "// TECHNICAL_STACK",
+    "items": [
+      {
+        "id": "sk-1",
+        "name": "SolidWorks"
+      },
+      {
+        "id": "sk-2",
+        "name": "MATLAB"
+      },
+      {
+        "id": "sk-3",
+        "name": "Python"
+      },
+      {
+        "id": "sk-4",
+        "name": "CFD"
+      },
+      {
+        "id": "sk-5",
+        "name": "FEA"
+      },
+      {
+        "id": "sk-6",
+        "name": "CAD/CAM"
+      },
+      {
+        "id": "sk-7",
+        "name": "Rocketry"
+      },
+      {
+        "id": "sk-8",
+        "name": "Avionics"
+      },
+      {
+        "id": "sk-9",
+        "name": "ANSYS"
+      },
+      {
+        "id": "sk-10",
+        "name": "GD&T"
+      },
+      {
+        "id": "sk-11",
+        "name": "Embedded C"
+      },
+      {
+        "id": "sk-12",
+        "name": "ROS"
+      },
+      {
+        "id": "sk-13",
+        "name": "Thermodynamics"
+      },
+      {
+        "id": "sk-14",
+        "name": "Structural Analysis"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "// INITIATE_CONTACT",
+    "heading": "Ready to Build Something Extraordinary?",
+    "description": "Whether it's a propulsion challenge, a complex system design, or a mission-critical component — let's engineer it together.",
+    "ctaPrimary": "Get In Touch",
+    "ctaSecondary": "About Me"
+  },
+  "stats": [
+    {
+      "id": "stat-1",
+      "value": "10+",
+      "label": "Engineering Projects"
+    },
+    {
+      "id": "stat-2",
+      "value": "3+",
+      "label": "Years Experience"
+    },
+    {
+      "id": "stat-3",
+      "value": "5+",
+      "label": "Technical Tools"
+    },
+    {
+      "id": "stat-4",
+      "value": "∞",
+      "label": "Problems Solved"
+    }
+  ]
+}
