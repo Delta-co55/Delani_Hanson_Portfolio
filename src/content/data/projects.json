@@ -1,0 +1,938 @@
+[
+  {
+    "id": "conveyor-belt",
+    "slug": "conveyor-belt",
+    "title": "Conveyor Belt System",
+    "tagline": "Automated material transport mechanism",
+    "description": "Built a working conveyor belt through three design iterations, troubleshooting motor torque, belt friction, and material flexibility until I landed on a solution that actually ran.",
+    "longDescription": "A 3D-printed conveyor belt that went through a couple of redesigns.",
+    "tags": [
+      "Mechanical Design",
+      "Fabrication",
+      "Motor Control",
+      "CAD"
+    ],
+    "category": "Mechanical",
+    "featured": true,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/conveyor-belt",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "CAD Design",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/conveyor-belt/cad/1",
+            "caption": "This is my first design for the conveyer belt. Two motors driving it on opposite sides and ends with 4 gears spinning equally; along with an inside being a long bar to allow attached gears."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/images/projects/conveyor-belt/cad/2",
+            "caption": "This is a stand for design 2 of the conveyer belt, this was a group project and one of my teammates printed the belt itself, I was able to get the belt and measure to make a suitable stand for it."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/images/projects/conveyor-belt/cad/3",
+            "caption": "These are three belt pieces put together, this was for the 2nd design, these get rid of a couple of problems from design 1's belt being the freedom of movement between pieces, for this design the belt pieces can't only move in my direction."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/images/projects/conveyor-belt/cad/4",
+            "caption": "This was a spur gear that I designed for the grove distance on the belt for design 2. "
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/images/projects/conveyor-belt/cad/5",
+            "caption": "These were my first design drawings on paper, I was debating whether to use the tension of a rubber band to help turn the belt but decided to try and get the groves precise to turn the belt."
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Assembly & Errors",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/videos/projects/conveyor-belt/assembly/video",
+        "videoCaption": "This is a video of design 2 almost working, I added two gear boxes on the side for the motors to have a stronger torque. Seen in the video it was able to move a little bit before it failed. This was due to the pieces of the belt itself being almost snapped fit which caused too much friction to move as well as the filament not allowing as much flexibly.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/conveyor-belt/assembly/1",
+            "caption": "This was the complete 1st design. The rectangular belt pieces as shown in the photo are off set in some areas and has excess slag this was due to the string used, it was cotton; some got caught up while others were smooth. The main problem with this design was the inability of the motors to drive the belt, there was too much weight, friction, and not enough tension to pull the belt. "
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/images/projects/conveyor-belt/assembly/2",
+            "caption": "This was deign 2, as shown in the photo I added the supports and gears to the belt. We used a PLA flexible filament to attached the belt pieces in this design. It was able to move manually but the filament used was not flexible enough to be moved by motors continuously. "
+          },
+          {
+            "id": "p3",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "label": "Final Design",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-81f7dce1-76cb-47cc-b46a-8a7a2ebb70b7.mp4",
+        "videoCaption": "This is the working conveyer belt. The part that helped out the most was the cutting of the belt pieces, that reduced friction which was crutial.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/conveyor-belt/final/1",
+            "caption": "This was the final product, it is a tweaked version of design 2. I replaced the filament with an elastic string and cut the belt pieces so they had more freedom of movement and less friction. "
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/images/projects/conveyor-belt/final/2",
+            "caption": "This is a top view of the belt, you can see how they all fit together and the areas where I cut. "
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/images/projects/conveyor-belt/final/3",
+            "caption": "The wiring wasn't complex I used a pico and motor driver, I only used one motor driver output. Since I used one output I attached both motors in parallel so they can get the same voltage."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/images/projects/conveyor-belt/final/4",
+            "caption": "This is the parts list for the conveyor belt system, including the motors, motor driver, Raspberry Pi Pico, and hardware used in the final build."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/images/projects/conveyor-belt/final/5",
+            "caption": "This is a standard code I use for testing motors and motor drivers to make sure everything is running smoothly. This code is used for one motor, that was why I put both motors in parallel. This was a vibe code."
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "label": "Testing",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/videos/projects/conveyor-belt/testing/video",
+        "videoCaption": "This is the video of the 320 grams moving. I wasn't able to find the maximum load it could hold but as shown in the video I believe the max load would be slightly higher than 320 grams so around 350 grams.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/conveyor-belt/testing/1",
+            "caption": "I did a couple of load test to see how the conveyer belt performs under weight."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/images/projects/conveyor-belt/testing/2",
+            "caption": "It successfully moved around 320 grams. "
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-conveyor-belt-testing-3-6-16e604bc.jpg",
+            "caption": "When I tried 500 grams the belt was able to move a little before stopping and failing."
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      }
+    ],
+    "projectDescription": "Three iterations, two failures, and a lot of troubleshooting. This project taught me how to actually diagnose a mechanical problem — not just try things randomly, but trace the failure back to its root cause and fix it there.",
+    "image": "/airo-assets/uploads/projects-conveyor-belt-473b5a40.jpg",
+    "finalReflection": "This project began as a group effort before transitioning into an individual build, and ultimately proved to be a success. The most significant challenge was achieving the precise tolerances needed to mate the gearbox with the conveyor belt — I went through approximately 20 gear iterations before landing on one that fit the belt, seated correctly in the gearbox, and snap-fit the bike spoke I used as a shaft. If I were to revisit this project, I would utilize both output channels of the motor driver to deliver equal voltage and current to each motor, which I believe would meaningfully increase load capacity. The scalability of this design is what I find most valuable: the core mechanism could be reproduced at a larger scale as a reliable sub-assembly within a more complex system."
+  },
+  {
+    "id": "hand-crank-generator",
+    "slug": "hand-crank-generator",
+    "title": "Four-Phase AC Generator",
+    "tagline": "Human-powered electrical generation",
+    "description": "Built a hand-crank AC generator from scratch — wound the coils by hand, 3D printed the housing, and wired a full-wave bridge rectifier to convert the output to usable DC voltage.",
+    "longDescription": "A hand-wound electromagnetic generator built to make hand motion into electricity.",
+    "tags": [
+      "Electrical",
+      "Gear Design",
+      "Energy Systems",
+      "SolidWorks"
+    ],
+    "category": "Electromechanical",
+    "featured": true,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/hand-crank-generator",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "CAD Design",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-cad-1-5f9d7a8e.png",
+            "caption": "This is a design for a 4 phase generator."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-cad-2-2-5177a42d.png",
+            "caption": "This is a magnet holder"
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-cad-3-1645c0b7.png",
+            "caption": "This is a crank to spin the magnets."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-cad-4-2e9c0b2a.png",
+            "caption": "This is the piece that makes the coils."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-cad-5-0c2940a5.png",
+            "caption": "This is everything connected together."
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Build & Assembly",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-assembly-1-f736c790.jpg",
+            "caption": "This is the final design, I used 8 diodes to make a 4 phase bridge rectifier."
+          },
+          {
+            "id": "p2",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-assembly-3-f864b972.jpg",
+            "caption": "These are what the components look like not assembled, I used one magnet for each coil but, there was another magnet plate so it is 2 magnets for one coil."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-assembly-4-dbca0cb3.jpg",
+            "caption": "It was a very tedious process wrapping everything together."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-hand-crank-generator-assembly-5-1dacc4de.png",
+            "caption": "This was my testing for the project. I was able to get 92mV but the diodes take away voltage. The diodes I was using were the 1N5819 which takes away .1V, I was using 4 of them. I was surprised to get this much voltage because of how many RPM's I was giving the generator. Voltage depends on RPM's, number of coils wrapped, and strength of magnets."
+          }
+        ]
+      }
+    ],
+    "projectDescription": "I built this to make electromagnetic induction tangible rather than just theoretical. Winding coils by hand and then measuring actual voltage output on a multimeter made the physics click in a way that reading about it never did.",
+    "image": "/airo-assets/uploads/projects-hand-crank-generator-f864b972.jpg",
+    "finalReflection": "Measuring 92mV on the multimeter after all that winding was genuinely satisfying. If I built this again I'd use stronger magnets and more coil turns to get meaningful voltage at lower RPM — but as a proof of concept, it did exactly what I needed it to."
+  },
+  {
+    "id": "pill-dispenser",
+    "slug": "pill-dispenser",
+    "title": "Automated Pill Dispenser",
+    "tagline": "Precision medication dispensing device",
+    "description": "Group project to design and build an automated pill dispenser. I developed my own independent design alongside contributing key components to the team's final solution.",
+    "longDescription": "A rotating-wheel pill dispenser that ejects one pill per timed cycle, built and coded from scratch.",
+    "tags": [
+      "Mechanism Design",
+      "Automation",
+      "CAD",
+      "SolidWorks"
+    ],
+    "category": "Mechanical",
+    "featured": true,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/pill-dispenser",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "CAD Design",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-cad-1-6cd8d4e3.png",
+            "caption": "This was a box I made for my version of a pill dispenser to hold the components."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-cad-2-6d7577ae.png",
+            "caption": "This is a holder for a cup to catch the pills."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-3fcac0cf.png",
+            "caption": "This is the cup itself to catch the pills"
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-cad-4-2b91ae87.png",
+            "caption": "This was a group project, the photo shown was the winning model we decided to use made by one of my group members."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-cad-5-2-8bca0fca.png",
+            "caption": "This was the revised rotational component I made to make everything work."
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Assembly & Errors",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-c010de3e-42a9-441e-b8f0-88f715f81b47.mp4",
+        "videoCaption": "This is an early assembly test showing the rotational dispensing mechanism cycling through compartments. The timing and indexing needed further refinement before it could reliably eject a single pill per cycle.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-assembly-1-dfaa4329.jpg",
+            "caption": "This was my version that I made for the project. The pills are added to the top and they are dispensed from the rotational component. I abandoned this design due to the group decided on the other one."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-assembly-2-2-98424cae.jpg",
+            "caption": "This was our first design, I had to add the several blue components to make it work properly but it was still the beginning process and would not work."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-assembly-3-ce9e698d.jpg",
+            "caption": "This was our groups final design that we presented. "
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "label": "Final Design",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-e376f95a-8d3a-4280-9e3a-c0741754e23f.mov",
+        "videoCaption": "This is the final product, that was set to a 10 second cycle, to dispense pills. I needed to adjust the motor more; I wanted it to move the duration of one section for each cycle. ",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-final-1-2-b8cdd083.jpg",
+            "caption": "The final assembled pill dispenser ready for demonstration. The rotational wheel indexes one compartment per timed cycle and drops a single pill into the catch cup below."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-final-2-b057717f.jpg",
+            "caption": "Internal view showing the 3D-printed gears and the motor mount. The gear reduction ensured the motor had enough torque to rotate the dispenser wheel reliably."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-final-3-2-17ff08bf.png",
+            "caption": ""
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-final-4-92d83cf9.png",
+            "caption": "This was vibe coded in the early stages of Ai, so there was debugging I had to do. The general code is a cycle that runs the motor to turn for a set duration and an IR sensor that controls the LED and Noise that is made."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-pill-dispenser-final-5-2-41393817.png",
+            "caption": ""
+          }
+        ]
+      }
+    ],
+    "projectDescription": "Working on this project as a group taught me a lot about how different approaches to the same problem can each have merit.",
+    "image": "/airo-assets/uploads/projects-pill-dispenser-ce9e698d.jpg",
+    "finalReflection": "This project also began as a group effort before becoming an individual build. The primary challenge was dialing in the tolerances on the rotating dispensing wheel — I needed enough clearance to eliminate friction while still retaining pills of varying sizes. Fortunately, I achieved an acceptable fit on the first functional print. Looking ahead, I would incorporate a higher gear reduction to trade rotational speed for torque, resulting in more controlled, precise movement of the dispensing mechanism. I would also replace the current gear train with a planetary gear system for a more compact footprint, allowing all electronics and drive components to fit cleanly within the enclosure. Overall, I would focus on a cleaner, more refined assembly."
+  },
+  {
+    "id": "personal-rocket",
+    "slug": "personal-rocket",
+    "title": "Scratch-Built Rocket",
+    "tagline": "Amateur high-power rocketry",
+    "description": "Designed and analyzed a model rocket in SolidWorks, ran CFD simulations to study airflow, and calculated a predicted apogee of 90.44 m using a D12-5 engine. Launch is pending weather clearance.",
+    "longDescription": "A model rocket designed in SolidWorks, analyzed with CFD, and built to test a predicted 90.44 m. Due to weather we cannot test at this time.",
+    "tags": [
+      "Rocketry",
+      "Aerodynamics",
+      "SolidWorks",
+      "Fabrication"
+    ],
+    "category": "Aerospace",
+    "featured": true,
+    "status": "In Progress",
+    "coverImage": "/airo-assets/images/projects/personal-rocket",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "SolidWorks Models",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-personal-rocket-cad-1-2-182cf5da.png",
+            "caption": "Nose cone model"
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-personal-rocket-cad-2-8f1192f0.png",
+            "caption": " Nose Egg model"
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-personal-rocket-cad-3-2c4ccd2d.png",
+            "caption": "Nose in-between model"
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-personal-rocket-cad-4-e322df30.png",
+            "caption": "Full rocket assembly in SolidWorks showing the complete airframe with fins, body, and nose cone mated together."
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Physical Build",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-cfeeca55-df2c-490a-9bb4-b468e60036f2.mp4",
+        "videoCaption": "This was our first attempt, as shown in the video it was oriented at an angle.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/personal-rocket/assembly/1",
+            "caption": "Rocket on the launch pad on the field, igniter wire attached and ready for launch. This was the first launch attempt."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-personal-rocket-assembly-2-6ef1590a.jpg",
+            "caption": "The cap that held the Rocket Engine."
+          },
+          {
+            "id": "p3",
+            "src": "",
+            "caption": "Motor mount detail showing the 24mm engine bay and the retaining clip that holds the D12-5 in place during boost."
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "label": "Hardware & Engine",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-personal-rocket-final-1-2cd58a6b.jpg",
+            "caption": "Completed rocket ready for launch — white body tube with red fins, nose cone seated and secured."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-personal-rocket-final-2-8c5611a6.jpg",
+            "caption": "Pre-launch weight check. The rocket's all-up mass was measured to validate the kinematic flight predictions."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-personal-rocket-final-3-0615034d.jpg",
+            "caption": "D12-5 engine selected for this launch. Max thrust: 32.90 N, total impulse: 20 N·s, thrust duration: 1.60 seconds, 5-second delay before ejection charge fires."
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "label": "CFD Analysis & Flight Predictions",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/personal-rocket/testing/1",
+            "caption": "CFD velocity magnitude simulation — Worst drag coefficient."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/images/projects/personal-rocket/testing/2",
+            "caption": "CFD velocity magnitude simulation — 2nd best drag coefficient."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/images/projects/personal-rocket/testing/4",
+            "caption": "CFD velocity magnitude simulation — Most efficient."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/images/projects/personal-rocket/testing/3",
+            "caption": "Hand-calculated flight trajectory using kinematic equations and the D12-5 thrust curve. Predicted apogee: 90.44 m in 5.16 seconds."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/images/projects/personal-rocket/testing/5",
+            "caption": "D12-5 engine specification sheet."
+          }
+        ]
+      }
+    ],
+    "projectDescription": "This project connected a lot of things I'd learned separately — CAD, fluid dynamics, kinematics — into one real design problem. Running the CFD and then calculating the flight performance from the engine spec sheet.",
+    "image": "/airo-assets/uploads/projects-personal-rocket-e322df30.png",
+    "finalReflection": "The most interesting part was how sensitive the altitude prediction is to small changes in mass and drag. A few grams either way shifts the time for maximum height noticeably. I'm genuinely curious to see how close the real flight comes to 90.44 meters — that's the part you can't simulate your way out of. I am unable to perform the test due to the weather outside being very snowpacked."
+  },
+  {
+    "id": "snowblower-go-cart",
+    "slug": "snowblower-go-cart",
+    "title": "Snowblower-to-Go-Kart Conversion",
+    "tagline": "Engine swap and chassis fabrication",
+    "description": "Attempted to convert a snowblower engine into a go-kart. The project was paused before completion due to safety concerns with the unfinished brake system, but I came away with real welding experience and a better understanding of how brake systems work.",
+    "longDescription": "A steel-framed go-kart powered by a salvaged snowblower engine — welded, braked, and still in progress.",
+    "tags": [
+      "Fabrication",
+      "Drivetrain",
+      "Welding",
+      "3D Printing"
+    ],
+    "category": "Mechanical",
+    "featured": false,
+    "status": "Paused",
+    "coverImage": "/airo-assets/images/projects/snowblower-go-cart",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "Frame & Component Design",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-cad-1-2-a79e32cb.png",
+            "caption": "Rotor holder's fabricated to fit the build."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-cad-2-d54fbc59.png",
+            "caption": "Brake caliper mount designed in SolidWorks to fit the rear axle geometry of the fabricated frame. Designed to hold bicycle breaks on car."
+          },
+          {
+            "id": "p3",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-cad-4-ab483ca3.png",
+            "caption": "Turning system to hold and turn the car."
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Fabrication & Welding",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-1-287085b7.jpg",
+            "caption": "Frame sections laid out on the garage floor before welding. Each piece was measured and cut to match the chassis dimensions."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-2-3fcd7c8f.jpg",
+            "caption": "Welded rear frame section. Learning to maintain a consistent bead and control heat input was the main challenge at this stage."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-3-f4a4a8b5.jpg",
+            "caption": "Front frame assembly with the steering column mount tacked in place for fitment check before final welding."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-4-2-65af1cdf.jpg",
+            "caption": "This are the front pieces to help with the steering system."
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "label": "Current State",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-13a3a00a-6668-4c20-8bfe-223a5d2ffdc7.mov",
+        "videoCaption": "The engine didn't run or start at the beggining.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/snowblower-go-cart/final/1",
+            "caption": "Engine assembly mounted to the welded frame. The snowblower engine is bolted down and the chain drive sprocket is aligned."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-final-2-2-7b66da50.jpg",
+            "caption": "What I had to disassemble from the snow blower."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-snowblower-go-cart-final-3-dff4c496.jpg",
+            "caption": "Engine close-up"
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      }
+    ],
+    "projectDescription": "I learned more from this unfinished project than I expected. Welding a steel frame, designing brake components, and then making the call to stop because the safety systems weren't ready — that last part might have been the most important engineering decision of the whole build.",
+    "image": "/airo-assets/uploads/projects-snowblower-go-cart-7b66da50.jpg",
+    "finalReflection": "Stopping this project was harder than it sounds. I'd put a lot of work into the frame and the engine mount, and walking away from it felt like giving up. But a go-kart without tested brakes is a liability, not a project. I'll come back to it and do it right.",
+    "standaloneVideo": "/airo-assets/uploads/videos/video-e56106e4-2d2a-4647-8c4e-d5fbad57365e.mov",
+    "standaloneVideoCaption": "Engine running after repairs — the snowblower motor fully operational before being mounted to the frame."
+  },
+  {
+    "id": "rc-car",
+    "slug": "rc-car",
+    "title": "Phone-Controlled RC Car",
+    "tagline": "Custom remote-controlled vehicle",
+    "description": "Built a phone-controlled RC car through three design iterations — going from a heavy, underpowered first prototype to a fully functional vehicle with working suspension, Bluetooth control, and a proper battery setup.",
+    "longDescription": "A Raspberry Pi–controlled RC car that took three full designs to drive, turn, and reverse reliably.",
+    "tags": [
+      "Raspberry Pi Pico",
+      "Motor Control",
+      "SolidWorks",
+      "Wiring"
+    ],
+    "category": "Electromechanical",
+    "featured": false,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/rc-car",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "CAD Design",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/rc-car/cad/1",
+            "caption": "This was RC Car 1, the idea was to have two motors, one drive and one turn. I tried to go with a lightweight design, adding wholes in places to reduce the weight. This was at the beginning of my 3D printing journey, I combined everything into one part. This was an inefficient way, I would use too much filament and wouldn't be able to edit it at all. "
+          },
+          {
+            "id": "p2",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-rc-car-cad-3-00080d1a.png",
+            "caption": "This is RC Car 2, I used the same idea of 1 motor drive and one motor turn. For this design I made everything snap fit so I can edit it later if need be. I also started to experiment with suspension in the back. "
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-rc-car-cad-4-54724508.png",
+            "caption": "This is RC Car 3, I decided to ditch the one motor drive and one motor turn system because of the failure within the other two designs. I made this one simple and snap fit as well with what I believe to be my best suspension. "
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "label": "Assembly & Errors",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-75d6f57b-dead-403d-b59f-b4625d2bd3d4.mp4",
+        "videoCaption": "This is a video of the car being able to move without the added components but still able to bear some weight load. This was a big improvement from the first design that could only work if the car was upside down with no weight added. ",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-rc-car-assembly-1-3-edb27873.jpg",
+            "caption": "This was the first problem I faced, the Raspberry Pi Pico W only accepts a voltage of 1.8V-5.5V. As shown in the testing later on if I remove any of the batteries the voltage goes to zero. I had to find a way to change the voltage."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-rc-car-assembly-2-82cc87fa.jpg",
+            "caption": "This was the physical RC Car 1, it was too heavy to move and turn, with the turning being under a lot of friction as well. It was able to turn without weight applied but was rough. It was able to drive when there was not weight applied aswell."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-rc-car-assembly-3-33ad283b.jpg",
+            "caption": "This is the physical RC Car 2, It was able to drive and turn without any components added on top of the car. Other than that I was able to make it attached to a battery pack and make it usable without a computer."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-rc-car-assembly-4-51befd70.png",
+            "caption": "This is the look at the suspension, and the snap fit at the back. "
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-rc-car-assembly-5-40110ef8.jpg",
+            "caption": "This was RC Car 1 as well, I believed the motors could drive the big wheels but they were far too weak. Nothing was able to move on this design that was why I switched out the tires for the design shown earlier. "
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "label": "Final Design",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-c469b331-390d-43ad-afe3-c6d6aafe885b.mov",
+        "videoCaption": "Final RC Car 3 driving under phone control. The car drives, turns, and reverses reliably — a significant improvement over the first two designs.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/images/projects/rc-car/final/1-2",
+            "caption": "This is the final RC Car 3, it was successful in everything, I had to change the battery to s single battery which was able to work."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-rc-car-final-2-35906a5b.jpg",
+            "caption": "This was the suspension I made for the car, It uses 4 springs, two on each motor/wheel. "
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-rc-car-final-3-2-b91bdf47.png",
+            "caption": "Parts list for the final RC Car 3 build, including the Raspberry Pi Pico W, motor driver, motors, battery, and 3D-printed chassis components."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-rc-car-final-4-72537e03.png",
+            "caption": "This was the second code made for this project, in the first code it was two motors one for driving forward and reversing and one for turning left and right and they were attached to the UART keys \"w\" \"s\" \"a\" and \"d\". This code was vibe coded, to use the ADA Fruit controller. "
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-rc-car-final-5-2-dd843524.png",
+            "caption": "Final version of the phone-control code using the Adafruit Bluefruit controller app. Button inputs map to motor direction commands sent over Bluetooth."
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "label": "Testing",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-b3614673-bf50-4d7f-aaca-fc69bbe235b3.mp4",
+        "videoCaption": "This was suspension testing.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-rc-car-testing-1-2-a1a737c6.jpg",
+            "caption": "As shown here wherever I removed a battery the voltage would go to zero. "
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-rc-car-testing-2-5e294cff.jpg",
+            "caption": "Voltage measurement across the motor driver input terminals confirming the step-down circuit was delivering the correct operating voltage to the Pico W."
+          },
+          {
+            "id": "p3",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p4",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p5",
+            "src": "",
+            "caption": ""
+          }
+        ]
+      }
+    ],
+    "projectDescription": "Three designs, each one failing in a different way. By the time I built RC Car 3 I had a pretty clear picture of what not to do — which made the decisions on the final version a lot more deliberate.",
+    "image": "/airo-assets/uploads/projects-rc-car-8c8766ae.jpg",
+    "finalReflection": "This was a demanding but ultimately successful project that went through three distinct design iterations — two of which failed before the final version performed as intended. The process taught me patience and the value of systematic iteration. One of the more nuanced challenges in the final design was the startup behavior: the battery pack I had selected used three diodes to step down voltage, but the resulting current was insufficient to overcome the motors' startup resistance. Swapping to a higher-current pack resolved the issue. If I were to build this again, I would incorporate front suspension, higher-torque motors, a gear reduction stage, and a purpose-built battery pack to improve both performance and reliability."
+  },
+  {
+    "id": "gear-torque-multiplier",
+    "slug": "gear-torque-multiplier",
+    "title": "Gear Torque Multiplier",
+    "tagline": "Gearbox design to amplify motor output",
+    "description": "Designed and built a compound gear train that multiplies input force by 5x, then verified it with direct load measurement using a digital scale.",
+    "longDescription": "A 3D-printed compound gear train with an 8:1 ratio, tested to confirm force multiplication with a digital scale.",
+    "tags": [
+      "Gear Design",
+      "Power Transmission",
+      "CAD",
+      "Fabrication"
+    ],
+    "category": "Mechanical",
+    "featured": false,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/gear-torque-multiplier",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "Gear Design & CAD",
+        "sectionDescription": "",
+        "videoUrl": "",
+        "videoCaption": "",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "",
+            "caption": "Input gear — smallest gear in the train, designed to accept the hand-crank input force."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-2-2-4564cd0c.png",
+            "caption": "Compound gear assembly in SolidWorks showing the full gear train layout and shaft positions."
+          },
+          {
+            "id": "p3",
+            "src": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-3-2-6f0ae993.jpg",
+            "caption": "3D-printed gear prototype test-fitted to verify tooth mesh quality and shaft alignment before final assembly."
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-4-67117b09.png",
+            "caption": "This was the force of the motor, without the gearbox."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-5-aa5d2b7d.png",
+            "caption": "This is the force after attaching the gear box, it is 5 times stronger from 22 grams to 108 grams."
+          }
+        ]
+      }
+    ],
+    "projectDescription": "Calculating a 5x force multiplication on paper is one thing. Measuring it on a scale is another. This project was about closing that gap — taking a theoretical gear ratio and turning it into something you can actually test. This is also a major component I've been using in recent projects, I hope to make cooler/better gear boxes in the future, like a planetary gear system.",
+    "image": "/airo-assets/uploads/projects-gear-torque-multiplier-4564cd0c.png",
+    "finalReflection": "Seeing the scale read out exactly what the gear ratio predicted was a good moment. The friction problem took a few print iterations to sort out, but that's the kind of thing you only learn by building it — no amount of CAD simulation would have told me exactly where the teeth needed more clearance."
+  },
+  {
+    "id": "solidworks-projects",
+    "slug": "solidworks-projects",
+    "title": "SolidWorks Design Projects",
+    "tagline": "3D modeling and simulation portfolio",
+    "description": "A collection of SolidWorks models covering mechanical assemblies, surface modeling, and motion simulation — built to push my CAD skills into new territory with each project.",
+    "longDescription": "A collection of SolidWorks models — crankshafts, motion simulations, and assemblies built to learn the software.",
+    "tags": [
+      "SolidWorks",
+      "CAD",
+      "FEA",
+      "Simulation"
+    ],
+    "category": "CAD",
+    "featured": false,
+    "status": "Completed",
+    "coverImage": "/airo-assets/images/projects/solidworks-projects",
+    "photoSections": [
+      {
+        "id": "cad",
+        "label": "Design Models",
+        "sectionDescription": "",
+        "videoUrl": "/airo-assets/uploads/videos/video-1d96492f-49ed-4027-84cf-0f722145877c.mp4",
+        "videoCaption": "This is a  mechanism I whipped up to turn rotational movement into straight linear motion.",
+        "photos": [
+          {
+            "id": "p1",
+            "src": "/airo-assets/uploads/projects-solidworks-projects-cad-1-13748f9a.png",
+            "caption": "This is the internal crank shaft component I used in the 4 stroke engine design showed below."
+          },
+          {
+            "id": "p2",
+            "src": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-4dc0a0cd.png",
+            "caption": "The internal component of a electric motor, this was one of my earliest projects in CAD."
+          },
+          {
+            "id": "p3",
+            "src": "",
+            "caption": ""
+          },
+          {
+            "id": "p4",
+            "src": "/airo-assets/uploads/projects-solidworks-projects-cad-4-785822f5.png",
+            "caption": "This is the electric motor, magnet holder."
+          },
+          {
+            "id": "p5",
+            "src": "/airo-assets/uploads/projects-solidworks-projects-cad-5-7263e01b.png",
+            "caption": "These are all the components together to form the electric motor"
+          }
+        ]
+      }
+    ],
+    "projectDescription": "Every model in this collection was an excuse to learn something new in SolidWorks. These helped me understand how to be far more efficient and how to make complex designs.",
+    "image": "/airo-assets/uploads/projects-solidworks-projects-13748f9a.png",
+    "finalReflection": "These are all old files I dug up, I have improved, I will add more recent designs soon.",
+    "standaloneVideo": "/airo-assets/uploads/videos/video-3d951f41-1d49-489d-8973-12bab62f3780.mp4",
+    "standaloneVideoCaption": "4 stroke engine."
+  }
+]

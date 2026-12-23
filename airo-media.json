@@ -1,0 +1,3473 @@
+{
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1222636238",
+    "searchQuery": "rocket engine aerospace engineering dark dramatic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1454352218",
+      "https://img1.wsimg.com/isteam/getty/1322704389"
+    ],
+    "userModified": false,
+    "createdAt": "2026-12-20T02:05:09.354Z",
+    "lastUpdated": "2026-12-20T02:05:09.354Z",
+    "gettyId": "1222636238",
+    "alternativeGettyIds": [
+      "1454352218",
+      "1322704389"
+    ]
+  },
+  "projects/liquid-propellant-engine": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/96920833",
+    "searchQuery": "liquid rocket engine propulsion mechanical engineering",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1650368399",
+      "https://img1.wsimg.com/isteam/getty/1581627031"
+    ],
+    "userModified": false,
+    "createdAt": "2026-12-20T02:05:10.155Z",
+    "lastUpdated": "2026-12-20T02:05:10.155Z",
+    "gettyId": "96920833",
+    "alternativeGettyIds": [
+      "1650368399",
+      "1581627031"
+    ]
+  },
+  "projects/uav-navigation": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2287998793",
+    "searchQuery": "autonomous drone UAV aerial vehicle engineering dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1399337709",
+      "https://img1.wsimg.com/isteam/getty/1479275448"
+    ],
+    "userModified": false,
+    "createdAt": "2026-12-20T02:05:10.210Z",
+    "lastUpdated": "2026-12-20T02:05:10.210Z",
+    "gettyId": "2287998793",
+    "alternativeGettyIds": [
+      "1399337709",
+      "1479275448"
+    ]
+  },
+  "projects/cnc-structural": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1198992216",
+    "searchQuery": "CNC machining precision metal manufacturing aerospace parts",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2300482893",
+      "https://img1.wsimg.com/isteam/getty/1440908297"
+    ],
+    "userModified": false,
+    "createdAt": "2026-12-20T02:05:10.240Z",
+    "lastUpdated": "2026-12-20T02:05:10.240Z",
+    "gettyId": "1198992216",
+    "alternativeGettyIds": [
+      "2300482893",
+      "1440908297"
+    ]
+  },
+  "projects/solidworks-projects": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-13748f9a.png",
+    "searchQuery": "mechanical crankshaft assembly technical drawing",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1418201298",
+      "https://img1.wsimg.com/isteam/getty/2235558150",
+      "https://img1.wsimg.com/isteam/getty/1471656733"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:46.259Z",
+    "lastUpdated": "2026-12-21T06:20:53.715Z",
+    "alternativeGettyIds": [
+      "1418201298",
+      "2235558150",
+      "1471656733"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-13748f9a.png": "wa9tmy8iv9_1797813691416_file_04vRCjMM8F.png"
+    },
+    "uploadContentHash": "ceb4577b0a1efda8e1ae836e7f2e82f7ca2d11b55ebf9155816aed6f93bfee0d",
+    "caption": "mechanical crankshaft assembly technical drawing"
+  },
+  "projects/hand-crank-generator": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-f864b972.jpg",
+    "searchQuery": "blue 3d printed motor with copper coils",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2077222628",
+      "https://img1.wsimg.com/isteam/getty/2285612248",
+      "https://img1.wsimg.com/isteam/getty/2265751671"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:46.294Z",
+    "lastUpdated": "2026-12-21T06:18:58.320Z",
+    "alternativeGettyIds": [
+      "2077222628",
+      "2285612248",
+      "2265751671"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-f864b972.jpg": "wa9tmy8iv9_1797813691434_file_Rs-dkwuI0a.jpg"
+    },
+    "uploadContentHash": "ac9154eefe8f6e54fd2c19d057c4283c72a9e9138cb4a060d153b8a832fe7875",
+    "caption": "blue 3d printed motor with copper coils"
+  },
+  "projects/conveyor-belt": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-473b5a40.jpg",
+    "searchQuery": "3d printed mechanical gears engineering project",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1585548505",
+      "https://img1.wsimg.com/isteam/getty/2188581236",
+      "https://img1.wsimg.com/isteam/getty/1351437617"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.327Z",
+    "lastUpdated": "2026-12-21T06:18:36.417Z",
+    "alternativeGettyIds": [
+      "1585548505",
+      "2188581236",
+      "1351437617"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-473b5a40.jpg": "wa9tmy8iv9_1797748556721_file_-O9Zr3xa-H.jpeg"
+    },
+    "uploadContentHash": "97b62a205a0fc53bc0c9de7b097548733f644ab786732943697f6fe006df3bce",
+    "caption": "3d printed mechanical gears engineering project"
+  },
+  "projects/pill-dispenser": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-ce9e698d.jpg",
+    "searchQuery": "white 3d printed fan with blue center",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2250981598",
+      "https://img1.wsimg.com/isteam/getty/2266352496",
+      "https://img1.wsimg.com/isteam/getty/1994961476"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.363Z",
+    "lastUpdated": "2026-12-21T06:19:21.028Z",
+    "alternativeGettyIds": [
+      "2250981598",
+      "2266352496",
+      "1994961476"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-ce9e698d.jpg": "wa9tmy8iv9_1797803660354_file_b5oqj3byMc.jpg"
+    },
+    "uploadContentHash": "96b96a3ea988fc38b5d17947942e836445c9d68212d34a120f80f06879284b80",
+    "caption": "white 3d printed fan with blue center"
+  },
+  "projects/personal-rocket": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-e322df30.png",
+    "searchQuery": "spacecraft rocket with deployed fins",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1470573268",
+      "https://img1.wsimg.com/isteam/getty/2269129972",
+      "https://img1.wsimg.com/isteam/getty/2262959643"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.400Z",
+    "lastUpdated": "2026-12-21T06:19:36.836Z",
+    "alternativeGettyIds": [
+      "1470573268",
+      "2269129972",
+      "2262959643"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-e322df30.png": "wa9tmy8iv9_1797816928217_file_NqG3XmSLB8.png"
+    },
+    "uploadContentHash": "59ff46d0d425501696d06b0ecc52d2f76e615060edad4fb32cfee67e9850cd26",
+    "caption": "spacecraft rocket with deployed fins"
+  },
+  "projects/rc-car": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-8c8766ae.jpg",
+    "searchQuery": "diy robot car with colorful wires",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2237681248",
+      "https://img1.wsimg.com/isteam/getty/1205505120",
+      "https://img1.wsimg.com/isteam/getty/532221257"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.433Z",
+    "lastUpdated": "2026-12-21T06:20:24.829Z",
+    "alternativeGettyIds": [
+      "2237681248",
+      "1205505120",
+      "532221257"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-8c8766ae.jpg": "wa9tmy8iv9_1797799003076_file_S3vQo_MJLo.JPG"
+    },
+    "uploadContentHash": "e1cdb3d2edaea5acb2db1e6fe090da963ed9903ec563f9466960058d809abffe",
+    "caption": "diy robot car with colorful wires"
+  },
+  "projects/gear-torque-multiplier": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-4564cd0c.png",
+    "searchQuery": "interlocking gears mechanical assembly diagram",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2174654991",
+      "https://img1.wsimg.com/isteam/getty/2249283175",
+      "https://img1.wsimg.com/isteam/getty/610258746"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.467Z",
+    "lastUpdated": "2026-12-21T06:20:37.011Z",
+    "alternativeGettyIds": [
+      "2174654991",
+      "2249283175",
+      "610258746"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-4564cd0c.png": "wa9tmy8iv9_1797822482185_file_m_A1dpYaI1.png"
+    },
+    "uploadContentHash": "3771b8cd71d581d65b6951e466df40f2d3c7b7781a83f7e7e30a6dd76afd92b4",
+    "caption": "interlocking gears mechanical assembly diagram"
+  },
+  "projects/snowblower-go-cart": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-7b66da50.jpg",
+    "searchQuery": "cluttered garage with snow removal equipment",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2276541617",
+      "https://img1.wsimg.com/isteam/getty/1272952505",
+      "https://img1.wsimg.com/isteam/getty/2238886057"
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T02:17:48.494Z",
+    "lastUpdated": "2026-12-21T06:20:05.265Z",
+    "alternativeGettyIds": [
+      "2276541617",
+      "1272952505",
+      "2238886057"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-7b66da50.jpg": "wa9tmy8iv9_1797833269308_file_iNwVi_3bTj.jpg"
+    },
+    "uploadContentHash": "1dcd12f15be42bb38bf1a22e811be7f81979bdced7258c072cf17a466449f675",
+    "caption": "cluttered garage with snow removal equipment"
+  },
+  "projects/conveyor-belt/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-1-f858f95b.png",
+    "searchQuery": "industrial conveyor belt system diagram",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-cad-1-ce1a4cea.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:55:28.558Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-cad-1-ce1a4cea.png": "wa9tmy8iv9_1797737939308_file_XLj12CWYD3.png",
+      "/airo-assets/uploads/projects-conveyor-belt-cad-1-f858f95b.png": "wa9tmy8iv9_1797736091499_file_OzLOAqQzkt.png"
+    },
+    "uploadContentHash": "a073e907a2143c83ebb6b1307152a1c88dcb4cc27de999a806416d5d35b68b97",
+    "caption": "industrial conveyor belt system diagram"
+  },
+  "projects/conveyor-belt/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-2-ce1a4cea.png",
+    "searchQuery": "three-post metal mounting bracket assembly",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-f858f95b.png",
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-e46e581e.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:50:13.276Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-e46e581e.png": "wa9tmy8iv9_1797737939316_file_y2QnvRHkPD.png",
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-f858f95b.png": "wa9tmy8iv9_1797736091499_file_OzLOAqQzkt.png",
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-ce1a4cea.png": "wa9tmy8iv9_1797737939308_file_XLj12CWYD3.png"
+    },
+    "uploadContentHash": "aaf12f5a71d47471e66ddb8472a0d524826d3d0b676336ebe68bc644324e5f52",
+    "caption": "three-post metal mounting bracket assembly"
+  },
+  "projects/conveyor-belt/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-3-e46e581e.png",
+    "searchQuery": "industrial conveyor belt system diagram",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:24:17.954Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-cad-3-e46e581e.png": "wa9tmy8iv9_1797737939316_file_y2QnvRHkPD.png"
+    },
+    "uploadContentHash": "b7c9186b89d0c49a26650080bcf8bf91ee487172570d80f3ba175404f7aeaa6e",
+    "caption": "industrial conveyor belt system diagram"
+  },
+  "projects/conveyor-belt/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-4-94e9ee04.png",
+    "searchQuery": "metal gear cog wheel illustration",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:28:52.711Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-cad-4-94e9ee04.png": "wa9tmy8iv9_1797740919036_file_fQOuY5b2sQ.png"
+    },
+    "uploadContentHash": "2062c0639a00f1b36ded0996c58341941727ba440f0629e68f8ed10c8b13aa0f",
+    "caption": "metal gear cog wheel illustration"
+  },
+  "projects/conveyor-belt/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-5-5bdcd3cf.png",
+    "searchQuery": "hand drawn mechanical engineering sketches notebook",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:58:47.412Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-cad-5-5bdcd3cf.png": "wa9tmy8iv9_1797742720817_file_DY1pm1Ko1Y.png"
+    },
+    "uploadContentHash": "1e4fbf3b3cf0f4df7895bf4970484aa3119aaaebbe095efcd414bd95e5569440",
+    "caption": "hand drawn mechanical engineering sketches notebook"
+  },
+  "projects/conveyor-belt/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-assembly-1-de248e1f.png",
+    "searchQuery": "",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:55:44.866Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-assembly-1-de248e1f.png": "wa9tmy8iv9_1797741394190_file_SiX__UBJO5.png"
+    },
+    "uploadContentHash": "c2863a941882e22c4ce173a300d4cbc94d4fab251ab4e70f9e7926fcae34af73"
+  },
+  "projects/conveyor-belt/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-assembly-2-99e69113.jpg",
+    "searchQuery": "mechanical conveyor belt prototype model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:42:32.583Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-assembly-2-99e69113.jpg": "wa9tmy8iv9_1797741744045_file_54d0TzrmBh.JPG"
+    },
+    "uploadContentHash": "c2e0aac8f3e45ca9520906d22bc4fc5f154f582552a37e110bdf983f6e47f43b",
+    "caption": "mechanical conveyor belt prototype model"
+  },
+  "projects/conveyor-belt/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/conveyor-belt/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/conveyor-belt/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/conveyor-belt/final/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-final-1-473b5a40.jpg",
+    "searchQuery": "3d printed mechanical gears prototype workspace",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T06:36:06.890Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-final-1-473b5a40.jpg": "wa9tmy8iv9_1797748556721_file_-O9Zr3xa-H.jpeg"
+    },
+    "uploadContentHash": "97b62a205a0fc53bc0c9de7b097548733f644ab786732943697f6fe006df3bce",
+    "caption": "3d printed mechanical gears prototype workspace"
+  },
+  "projects/conveyor-belt/final/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-final-2-ee1ee072.jpg",
+    "searchQuery": "piano keys on wooden surface",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T06:49:24.160Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-final-2-ee1ee072.jpg": "wa9tmy8iv9_1797748966092_file_-qUv0t5U7n.jpeg"
+    },
+    "uploadContentHash": "c2cee5199074a9442147252f85bae7ccd1c94a3ce4163131f6109560223d94da",
+    "caption": "piano keys on wooden surface"
+  },
+  "projects/conveyor-belt/final/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-final-3-bf27ca36.jpg",
+    "searchQuery": "electronics wiring breadboard circuit assembly",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T06:41:43.079Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-final-3-bf27ca36.jpg": "wa9tmy8iv9_1797748702541_file_79PhdHxhYr.jpg"
+    },
+    "uploadContentHash": "658396b84d0c292789f4f01145c4a6f46e067a5dfae75faf5c6c2fb429fbc554",
+    "caption": "electronics wiring breadboard circuit assembly"
+  },
+  "projects/conveyor-belt/final/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-final-4-f04857da.png",
+    "searchQuery": "mechanical project parts list inventory",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T06:29:47.875Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-final-4-f04857da.png": "wa9tmy8iv9_1797748166284_file_GWLCEUS396.png"
+    },
+    "uploadContentHash": "9c43db3ba370e43da25bbc7c8a4080e095647a293fec6265f0604b528f16c9b8",
+    "caption": "mechanical project parts list inventory"
+  },
+  "projects/conveyor-belt/final/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-final-5-c3dd9f83.png",
+    "searchQuery": "python code motor control pwm script",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T06:29:17.021Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-final-5-c3dd9f83.png": "wa9tmy8iv9_1797742877372_file_afvd_0ncOV.png"
+    },
+    "uploadContentHash": "667f221954b78bad69d6d1b4eb3bf5062366f6753c2e391331c0184a18fbd15f",
+    "caption": "python code motor control pwm script"
+  },
+  "projects/conveyor-belt/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-1-fe7b8496.png",
+    "searchQuery": "electrical converter device on desk",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T07:48:21.144Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-1-fe7b8496.png": "wa9tmy8iv9_1797750885900_file_M2drefZQAO.PNG"
+    },
+    "uploadContentHash": "651878922966e925e2b328b69b7662911ab62a5d63b8e076de0ac5ad300919bf",
+    "caption": "electrical converter device on desk"
+  },
+  "projects/conveyor-belt/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-2-66861083.jpg",
+    "searchQuery": "color reference chart electrical wire manufacturer",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T07:49:23.268Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-2-66861083.jpg": "wa9tmy8iv9_1797752954323_file_oMXF5zxmg-.JPG"
+    },
+    "uploadContentHash": "e37e849e727b527e61e18fac328335821d496ec4ed2224b67b4fdac407ab6262",
+    "caption": "color reference chart electrical wire manufacturer"
+  },
+  "projects/conveyor-belt/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/conveyor-belt/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/conveyor-belt/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "conveyor-belt testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-cad-1-5f9d7a8e.png",
+    "searchQuery": "dark gear icon on gray background",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:42:05.226Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-cad-1-5f9d7a8e.png": "wa9tmy8iv9_1797813683747_file_RQp5m1Fz37.png"
+    },
+    "uploadContentHash": "f0768ff2799934763f3a45fa6df225c73cbeab2503627567307a931873ec1959",
+    "caption": "dark gear icon on gray background"
+  },
+  "projects/hand-crank-generator/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-cad-3-1645c0b7.png",
+    "searchQuery": "industrial pipe elbow connector 3d model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:42:20.217Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-cad-3-1645c0b7.png": "wa9tmy8iv9_1797813683749_file_G8SthEmEfN.png"
+    },
+    "uploadContentHash": "142e6753caaaa31486df80fbac040eef8399e6ff5155a86cda582e7bfdd05d10",
+    "caption": "industrial pipe elbow connector 3d model"
+  },
+  "projects/hand-crank-generator/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-cad-4-2e9c0b2a.png",
+    "searchQuery": "wireless earbuds charging case open",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:42:31.220Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-cad-4-2e9c0b2a.png": "wa9tmy8iv9_1797813683752_file_VIDu0Wwj4-.png"
+    },
+    "uploadContentHash": "1bec3cbb757ab43e572d58492c1545e36635f89b79f1ea7155169ea1f6ad5424",
+    "caption": "wireless earbuds charging case open"
+  },
+  "projects/hand-crank-generator/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-cad-5-0c2940a5.png",
+    "searchQuery": "mechanical clamp vise assembly diagram",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:07:00.073Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-cad-5-0c2940a5.png": "wa9tmy8iv9_1797815175438_file_qqftOROu9g.png"
+    },
+    "uploadContentHash": "7884b01983bb740ac41d87516cfe9096b4487f3f6bb33b8a84c29fbc43473d66",
+    "caption": "mechanical clamp vise assembly diagram"
+  },
+  "projects/hand-crank-generator/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-assembly-1-f736c790.jpg",
+    "searchQuery": "blue electric motor prototype demonstration",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:43:10.253Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-assembly-1-f736c790.jpg": "wa9tmy8iv9_1797813691438_file_LFbPwA6zEN.jpg"
+    },
+    "uploadContentHash": "7aeae19760e4f8f022013908b02423df21cedf1d29d412b3208a75ce756fb19f",
+    "caption": "blue electric motor prototype demonstration"
+  },
+  "projects/hand-crank-generator/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-assembly-3-f864b972.jpg",
+    "searchQuery": "blue 3d printed motor with copper coils",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:43:24.551Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-assembly-3-f864b972.jpg": "wa9tmy8iv9_1797813691434_file_Rs-dkwuI0a.jpg"
+    },
+    "uploadContentHash": "ac9154eefe8f6e54fd2c19d057c4283c72a9e9138cb4a060d153b8a832fe7875",
+    "caption": "blue 3d printed motor with copper coils"
+  },
+  "projects/hand-crank-generator/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-assembly-4-dbca0cb3.jpg",
+    "searchQuery": "3d printed robot parts with led lights",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:43:32.848Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-assembly-4-dbca0cb3.jpg": "wa9tmy8iv9_1797813691425_file_49x0RQGv_7.jpg"
+    },
+    "uploadContentHash": "98e5fd3b6d5ddca75c08c6eea8799a0d6b807b7a3857b92e1a888408e0273481",
+    "caption": "3d printed robot parts with led lights"
+  },
+  "projects/hand-crank-generator/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-assembly-5-1dacc4de.png",
+    "searchQuery": "hand testing electrical device with multimeter",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T00:43:39.947Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-assembly-5-1dacc4de.png": "wa9tmy8iv9_1797813683732_file_mnAxTpvfPC.PNG"
+    },
+    "uploadContentHash": "56e9680f858f8484542eacf73b95f7849794ecffdde204adb49dd60e35400acb",
+    "caption": "hand testing electrical device with multimeter"
+  },
+  "projects/hand-crank-generator/final/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/final/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/final/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/final/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/final/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/hand-crank-generator/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "hand-crank-generator testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-1-6cd8d4e3.png",
+    "searchQuery": "architectural blueprint box dimensions technical drawing",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:52:39.387Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-cad-1-6cd8d4e3.png": "wa9tmy8iv9_1797803549997_file_JsbHMazmZs.png"
+    },
+    "uploadContentHash": "34fdf63bcb6b5d78301356c8f3a6f3828e2d54e2b4f9c5b21582763a8ceb0865",
+    "caption": "architectural blueprint box dimensions technical drawing"
+  },
+  "projects/pill-dispenser/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-2-6d7577ae.png",
+    "searchQuery": "technical drawing rectangular block elliptical hole",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:52:59.621Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-cad-2-6d7577ae.png": "wa9tmy8iv9_1797803550009_file_gcR9LGmr4N.png"
+    },
+    "uploadContentHash": "4357ca5c4003a12dbd6e46f8d9eafb054bd51f76e8840caa0be6ecbd87b75a98",
+    "caption": "technical drawing rectangular block elliptical hole"
+  },
+  "projects/pill-dispenser/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-4-2b91ae87.png",
+    "searchQuery": "automated pill dispenser wheel mechanism",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:53:39.410Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-cad-4-2b91ae87.png": "wa9tmy8iv9_1797803604063_file_Eoj5oVgATY.png"
+    },
+    "uploadContentHash": "a9744aee9eb21ff2a180e9a755f664a0242d60873ced0c48aa274d619074357e",
+    "caption": "automated pill dispenser wheel mechanism"
+  },
+  "projects/pill-dispenser/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-assembly-1-dfaa4329.jpg",
+    "searchQuery": "blue 3d printed robot figurine",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:54:24.651Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-assembly-1-dfaa4329.jpg": "wa9tmy8iv9_1797803660332_file_fZWk_gbkHg.jpg"
+    },
+    "uploadContentHash": "4188023207d8440d8d1509910eb7107ae2265ea2c03c140832b174909b0f2b93",
+    "caption": "blue 3d printed robot figurine"
+  },
+  "projects/pill-dispenser/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-assembly-3-ce9e698d.jpg",
+    "searchQuery": "white 3d printed fan with blue center",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T22:01:25.815Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-assembly-3-ce9e698d.jpg": "wa9tmy8iv9_1797803660354_file_b5oqj3byMc.jpg"
+    },
+    "uploadContentHash": "96b96a3ea988fc38b5d17947942e836445c9d68212d34a120f80f06879284b80",
+    "caption": "white 3d printed fan with blue center"
+  },
+  "projects/pill-dispenser/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/final/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/final/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-2-b057717f.jpg",
+    "searchQuery": "3d printed gears and mechanical parts",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T22:09:50.939Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-2-b057717f.jpg": "wa9tmy8iv9_1797804575399_file_0Xghqwe5P6.JPG"
+    },
+    "uploadContentHash": "71b0c300d072b00f4c124720ab8ea113728227d87da19ff8dd7ab4574490b38f",
+    "caption": "3d printed gears and mechanical parts"
+  },
+  "projects/pill-dispenser/final/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/final/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-4-92d83cf9.png",
+    "searchQuery": "python code raspberry pi motor control",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-final-4-41393817.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T22:16:50.351Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-4-41393817.png": "wa9tmy8iv9_1797804964295_file_2uzXVbZNuk.png",
+      "/airo-assets/uploads/projects-pill-dispenser-final-4-92d83cf9.png": "wa9tmy8iv9_1797804964290_file_Av_34HCuh_.png"
+    },
+    "uploadContentHash": "f29b6d26e7ce5d953a2c4a54c96fe76262d354c0595dc7b5300f989ab8bc2de9",
+    "caption": "python code raspberry pi motor control"
+  },
+  "projects/pill-dispenser/final/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-5-92d83cf9.png",
+    "searchQuery": "python code raspberry pi motor control",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T22:16:19.282Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-5-92d83cf9.png": "wa9tmy8iv9_1797804964290_file_Av_34HCuh_.png"
+    },
+    "uploadContentHash": "f29b6d26e7ce5d953a2c4a54c96fe76262d354c0595dc7b5300f989ab8bc2de9",
+    "caption": "python code raspberry pi motor control"
+  },
+  "projects/pill-dispenser/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/pill-dispenser/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "pill-dispenser testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-2-8f1192f0.png",
+    "searchQuery": "solidworks cad cylindrical rocket nozzle design",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:03:19.790Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-cad-2-8f1192f0.png": "wa9tmy8iv9_1797816890963_file_-rw3-Owr5I.png"
+    },
+    "uploadContentHash": "e760c446f3d0d5b4a6968df4848dc057cf44479d16c0dd6f5167a1facc2e95bc",
+    "caption": "solidworks cad cylindrical rocket nozzle design"
+  },
+  "projects/personal-rocket/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-3-2c4ccd2d.png",
+    "searchQuery": "solidworks cad cone shaped 3d model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:35:11.864Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-cad-3-2c4ccd2d.png": "wa9tmy8iv9_1797816890971_file_SH8t597v5r.png"
+    },
+    "uploadContentHash": "5074a1970b8b17c93b3ce9bad996f5eae6ec39a16a763bb7ecadc0d1c27d5814",
+    "caption": "solidworks cad cone shaped 3d model"
+  },
+  "projects/personal-rocket/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-4-e322df30.png",
+    "searchQuery": "spacecraft rocket with deployed fins",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:35:41.920Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-cad-4-e322df30.png": "wa9tmy8iv9_1797816928217_file_NqG3XmSLB8.png"
+    },
+    "uploadContentHash": "59ff46d0d425501696d06b0ecc52d2f76e615060edad4fb32cfee67e9850cd26",
+    "caption": "spacecraft rocket with deployed fins"
+  },
+  "projects/personal-rocket/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-5-182cf5da.png",
+    "searchQuery": "solidworks cad cone 3d model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:03:28.419Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-cad-5-182cf5da.png": "wa9tmy8iv9_1797816890968_file_GXbO5ygINJ.png"
+    },
+    "uploadContentHash": "1f4425e7e8c19d4f36185d7898b5bc5bed9234071443cee7cd409b9e976d6d28",
+    "caption": "solidworks cad cone 3d model"
+  },
+  "projects/personal-rocket/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-assembly-1-78f1593f.jpg",
+    "searchQuery": "model rocket on grass field",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T22:56:22.847Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-78f1593f.jpg": "wa9tmy8iv9_1797817117856_file_nyQ8cOskJh.jpg"
+    },
+    "uploadContentHash": "46cbd5da2f3cf7fea1cd0443aecdc8123616f04dac60be7f2485b739c3c718d0",
+    "caption": "model rocket on grass field"
+  },
+  "projects/personal-rocket/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-assembly-2-6ef1590a.jpg",
+    "searchQuery": "hand holding black pipe fitting outdoors",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:04:29.172Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-assembly-2-6ef1590a.jpg": "wa9tmy8iv9_1797817117870_file_tQSQEJ1NqI.jpg"
+    },
+    "uploadContentHash": "029a8e50aa198f5663f748468b2b550ad9a955a093ffac8fcb1f059c97b40145",
+    "caption": "hand holding black pipe fitting outdoors"
+  },
+  "projects/personal-rocket/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/final/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-final-1-2cd58a6b.jpg",
+    "searchQuery": "white rocket model red fins desk",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T05:58:16.700Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-final-1-2cd58a6b.jpg": "wa9tmy8iv9_1797818679260_file_kr0NONph9e.JPG"
+    },
+    "uploadContentHash": "71baf29e7f266a8544ed1a99cb3bad8c6eaa2e439920ad8e3f20cda80397a289",
+    "caption": "white rocket model red fins desk"
+  },
+  "projects/personal-rocket/final/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-final-2-8c5611a6.jpg",
+    "searchQuery": "digital scale displaying weight measurement",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:04:54.114Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-final-2-8c5611a6.jpg": "wa9tmy8iv9_1797818679244_file_ZNEZ62IWJL.JPG"
+    },
+    "uploadContentHash": "fac07e5c8d8ff12f57c3e14a041ed3d11084a2679c7e1d1eeecf4ca950754a8a",
+    "caption": "digital scale displaying weight measurement"
+  },
+  "projects/personal-rocket/final/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-final-3-0615034d.jpg",
+    "searchQuery": "model rocket engine d12-5 package contents",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:05:01.140Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-final-3-0615034d.jpg": "wa9tmy8iv9_1797818679252_file_mHKG1Sxte1.JPG"
+    },
+    "uploadContentHash": "0a42f7248c5b629ec11dbdb046b6efefe9b3b6ad7873c7f445e7bda11a47694a",
+    "caption": "model rocket engine d12-5 package contents"
+  },
+  "projects/personal-rocket/final/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/final/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "personal-rocket final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/personal-rocket/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-1-413b3a6d.png",
+    "searchQuery": "rocket velocity magnitude visualization simulation",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T18:42:36.990Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-1-413b3a6d.png": "wa9tmy8iv9_1797817008066_file_ClwcDexnnB.png"
+    },
+    "uploadContentHash": "41823c8828503dda4823d6014bcb287880f0a8fb12094912b2308709a0a830a9",
+    "caption": "rocket velocity magnitude visualization simulation"
+  },
+  "projects/personal-rocket/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-2-7b8e8cb0.png",
+    "searchQuery": "3d fluid dynamics velocity magnitude visualization",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T18:42:38.219Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-2-7b8e8cb0.png": "wa9tmy8iv9_1797817008058_file_ORIsPaoHt4.png"
+    },
+    "uploadContentHash": "12a9561f67e1e828d22ed80b497a7e71e018e5fcc08cdfd1f3102e31ae479319",
+    "caption": "3d fluid dynamics velocity magnitude visualization"
+  },
+  "projects/personal-rocket/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-3-44bd00d8.jpg",
+    "searchQuery": "physics projectile motion calculations graph",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T21:55:27.855Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-44bd00d8.jpg": "wa9tmy8iv9_1797975876570_file_Q0sQ7Ktz6N.JPG"
+    },
+    "uploadContentHash": "4aaf22e2ca5276f6c06e2e5e987fb38c9079148c360a5a4ffe52277e38331d74",
+    "caption": "physics projectile motion calculations graph"
+  },
+  "projects/personal-rocket/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-4-bc8d8796.png",
+    "searchQuery": "rocket velocity magnitude thermal visualization",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-testing-4-44bd00d8.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T22:56:23.365Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-4-bc8d8796.png": "wa9tmy8iv9_1797817008070_file_aScbb6cSts.png",
+      "/airo-assets/uploads/projects-personal-rocket-testing-4-44bd00d8.jpg": "wa9tmy8iv9_1797975876570_file_Q0sQ7Ktz6N.JPG"
+    },
+    "uploadContentHash": "f35030c4ce2665316f65d4ff5354edf0df0064cdc95c68abd5ff91aca4bc874a",
+    "caption": "rocket velocity magnitude thermal visualization"
+  },
+  "projects/personal-rocket/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-5-12024133.png",
+    "searchQuery": "d12 engine thrust performance specifications chart",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T22:33:52.371Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-5-12024133.png": "wa9tmy8iv9_1797978153503_file_jQMEC2plfA.png"
+    },
+    "uploadContentHash": "fdf621a3e0d4b9e7fe73c11f57a7e69083be69f8d7c5575826be0277e18f5d46",
+    "caption": "d12 engine thrust performance specifications chart"
+  },
+  "projects/snowblower-go-cart/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-cad-2-d54fbc59.png",
+    "searchQuery": "solidworks 3d mechanical brake component design",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:08:21.760Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-cad-2-d54fbc59.png": "wa9tmy8iv9_1797833269283_file_AVOojpvcbr.png"
+    },
+    "uploadContentHash": "08dc330350764b3327535bb5cc6bc299cf3b3ea99d79e01a984eb0539f7e6eea",
+    "caption": "solidworks 3d mechanical brake component design"
+  },
+  "projects/snowblower-go-cart/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-cad-3-a79e32cb.png",
+    "searchQuery": "solidworks cad 3d mechanical part design",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:08:27.431Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-cad-3-a79e32cb.png": "wa9tmy8iv9_1797833269296_file_qjxGUpurx4.png"
+    },
+    "uploadContentHash": "db7a246fa76d7a08c9bda837e84591bf33689624f75beb97f8c3092515669313",
+    "caption": "solidworks cad 3d mechanical part design"
+  },
+  "projects/snowblower-go-cart/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-cad-4-ab483ca3.png",
+    "searchQuery": "3d mechanical part cad model assembly",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:08:32.854Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-cad-4-ab483ca3.png": "wa9tmy8iv9_1797833269303_file_dyMWr6r6hN.png"
+    },
+    "uploadContentHash": "df0ee50ff2ddc473b7e4ba00588c529f289aee14d108fc09b4c0191039d8e603",
+    "caption": "3d mechanical part cad model assembly"
+  },
+  "projects/snowblower-go-cart/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-1-287085b7.jpg",
+    "searchQuery": "garage floor with disassembled door parts",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:08:43.387Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-assembly-1-287085b7.jpg": "wa9tmy8iv9_1797833277839_file_-76nKFeYM_.jpg"
+    },
+    "uploadContentHash": "aea2297e2f285ef01c0bc359867751ea98674b398a795890a3fd7f4044519e4f",
+    "caption": "garage floor with disassembled door parts"
+  },
+  "projects/snowblower-go-cart/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-2-3fcd7c8f.jpg",
+    "searchQuery": "black metal roof rack on concrete floor",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:09:32.737Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-assembly-2-3fcd7c8f.jpg": "wa9tmy8iv9_1797833353544_file_yftY8vYX4T.jpg"
+    },
+    "uploadContentHash": "b2a54bb4f7c88229187208d737e6ef77039dbd14a08517308ebdd0b889fb8688",
+    "caption": "black metal roof rack on concrete floor"
+  },
+  "projects/snowblower-go-cart/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-3-f4a4a8b5.jpg",
+    "searchQuery": "woodworking project with tools garage floor",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:09:39.885Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-assembly-3-f4a4a8b5.jpg": "wa9tmy8iv9_1797833353559_file_kKUma7ajPs.jpg"
+    },
+    "uploadContentHash": "2b2efaf1e48f749ab8c5b13a842cf513d0855f72660bb48909755779335b7a04",
+    "caption": "woodworking project with tools garage floor"
+  },
+  "projects/snowblower-go-cart/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-5-65af1cdf.jpg",
+    "searchQuery": "vintage electrical plugs wooden handles concrete floor",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:11:35.164Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-assembly-5-65af1cdf.jpg": "wa9tmy8iv9_1797833277848_file_GVh_C41v0T.jpg"
+    },
+    "uploadContentHash": "df76555f41028f5ff4215366f55d7a4592e891e1a5429de2c12897d7ce243439",
+    "caption": "vintage electrical plugs wooden handles concrete floor"
+  },
+  "projects/snowblower-go-cart/final/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-final-1-0ec65394.jpg",
+    "searchQuery": "engine assembly on workbench workshop",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T21:55:30.393Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-final-1-0ec65394.jpg": "wa9tmy8iv9_1797975876588_file_6moITKtf9B.JPG"
+    },
+    "uploadContentHash": "b4033ad50ffdab9c50efdab5036512c4d7f80f57760cea07180cc70adea3e528",
+    "caption": "engine assembly on workbench workshop"
+  },
+  "projects/snowblower-go-cart/final/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/final/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-final-3-dff4c496.jpg",
+    "searchQuery": "diesel engine motor garage floor",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T06:15:57.911Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-final-3-dff4c496.jpg": "wa9tmy8iv9_1797833269317_file_wpX2earQ0o.jpg"
+    },
+    "uploadContentHash": "eebf64d47dd798c5c2b5dc4f302a7caef6546def0d44bb625e32cbfc7207e0ff",
+    "caption": "diesel engine motor garage floor"
+  },
+  "projects/snowblower-go-cart/final/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/final/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/snowblower-go-cart/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "snowblower-go-cart testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-1-a27b9be6.png",
+    "searchQuery": "metal barbecue grill technical drawing",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-cad-1-00080d1a.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:01:12.865Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-1-a27b9be6.png": "wa9tmy8iv9_1797796178253_file_vby_lLyLKi.png",
+      "/airo-assets/uploads/projects-rc-car-cad-1-00080d1a.png": "wa9tmy8iv9_1797796733627_file_Q48fcdC9I3.png"
+    },
+    "uploadContentHash": "3863a3cc25fea838cb2258959ded6c87245cadd0c9bb4f0b13a640ac511e4b0d",
+    "caption": "metal barbecue grill technical drawing"
+  },
+  "projects/rc-car/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-3-00080d1a.png",
+    "searchQuery": "mechanical gear assembly industrial machine",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-cad-3-54724508.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:02:51.195Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-3-54724508.png": "wa9tmy8iv9_1797796930846_file_7RJfUQpduY.png",
+      "/airo-assets/uploads/projects-rc-car-cad-3-00080d1a.png": "wa9tmy8iv9_1797796733627_file_Q48fcdC9I3.png"
+    },
+    "uploadContentHash": "be74e527693bd2901a7932fef9587b966d58770d39837aeea4b5b39ddc01c74d",
+    "caption": "mechanical gear assembly industrial machine"
+  },
+  "projects/rc-car/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-4-54724508.png",
+    "searchQuery": "industrial cart with wheels 3d model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:03:00.100Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-4-54724508.png": "wa9tmy8iv9_1797796930846_file_7RJfUQpduY.png"
+    },
+    "uploadContentHash": "5f18ad25346e34ffa6f3f5e6c83d865a1b8681d8b34582565f6e2cbc06c2bdf8",
+    "caption": "industrial cart with wheels 3d model"
+  },
+  "projects/rc-car/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-2-82cc87fa.jpg",
+    "searchQuery": "electronics project with batteries and wiring",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:09:03.369Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-2-82cc87fa.jpg": "wa9tmy8iv9_1797797299948_file_2JFeqfLZZx.JPG"
+    },
+    "uploadContentHash": "d2069807fad57c83a620908279cbba7c2b5c8ea6aca994b48e0e005310b31d9a",
+    "caption": "electronics project with batteries and wiring"
+  },
+  "projects/rc-car/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-3-33ad283b.jpg",
+    "searchQuery": "diy robot with wired circuit board components",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-3-1e2cb3c0.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:11:52.407Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-3-1e2cb3c0.jpg": "wa9tmy8iv9_1797797299961_file_X08uFqp_Ha.JPG",
+      "/airo-assets/uploads/projects-rc-car-assembly-3-33ad283b.jpg": "wa9tmy8iv9_1797797498393_file_JM_kw-oLy4.JPG"
+    },
+    "uploadContentHash": "3912f5ba325949edff01f63f4cb6f99dd8144d99f3d6a08f91d4062ec8610cc9",
+    "caption": "diy robot with wired circuit board components"
+  },
+  "projects/rc-car/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-4-51befd70.png",
+    "searchQuery": "hand assembling white 3d printed parts",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-4-84ec2dae.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:11:43.838Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-4-84ec2dae.jpg": "wa9tmy8iv9_1797797299965_file_KlBJKYC2Ce.JPG",
+      "/airo-assets/uploads/projects-rc-car-assembly-4-51befd70.png": "wa9tmy8iv9_1797797498379_file_stlUfi9-GN.PNG"
+    },
+    "uploadContentHash": "60c7e5b06390a58c0c049d6ecb03b0644af20b4ab090014c11598e00473a1c03",
+    "caption": "hand assembling white 3d printed parts"
+  },
+  "projects/rc-car/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-5-40110ef8.jpg",
+    "searchQuery": "diy robot with colorful wires and wheels",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:09:43.664Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-5-40110ef8.jpg": "wa9tmy8iv9_1797797299983_file_ula2lFHXPv.jpg"
+    },
+    "uploadContentHash": "8146f49a1f5a2b70b20490d083703c325cb46640656ff1a09be7ee6911a7f2b9",
+    "caption": "diy robot with colorful wires and wheels"
+  },
+  "projects/rc-car/final/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/final/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-2-35906a5b.jpg",
+    "searchQuery": "electronics circuit board with colored wires",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:37:14.815Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-2-35906a5b.jpg": "wa9tmy8iv9_1797799003062_file_kK2JWCGIgw.JPG"
+    },
+    "uploadContentHash": "58619cdcfbf9bc6bef76f92718a2aded7849b956938f18d9c97b6b59d5f95075",
+    "caption": "electronics circuit board with colored wires"
+  },
+  "projects/rc-car/final/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/final/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-4-72537e03.png",
+    "searchQuery": "python code robot motor control settings",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-final-4-dd843524.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:00:55.597Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-4-dd843524.png": "wa9tmy8iv9_1797800408958_file_ViuoV_d7i5.png",
+      "/airo-assets/uploads/projects-rc-car-final-4-72537e03.png": "wa9tmy8iv9_1797800408950_file_PivduV1jGO.png"
+    },
+    "uploadContentHash": "48c064ab86afb2a9e7e6ad9c07d7f4f07f438e734522a903f468bafcc776e3ce",
+    "caption": "python code robot motor control settings"
+  },
+  "projects/rc-car/final/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-5-72537e03.png",
+    "searchQuery": "python code robot motor control settings",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T21:00:32.589Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-5-72537e03.png": "wa9tmy8iv9_1797800408950_file_PivduV1jGO.png"
+    },
+    "uploadContentHash": "48c064ab86afb2a9e7e6ad9c07d7f4f07f438e734522a903f468bafcc776e3ce",
+    "caption": "python code robot motor control settings"
+  },
+  "projects/rc-car/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-testing-2-5e294cff.jpg",
+    "searchQuery": "digital multimeter testing battery circuit",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T20:42:39.019Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-testing-2-5e294cff.jpg": "wa9tmy8iv9_1797799336352_file_5U52j1ZyUU.JPG"
+    },
+    "uploadContentHash": "63f19c7a75f7a1f9f0e2844e61ce15c773e4058fa6db7fddcfc47c887222fac8",
+    "caption": "digital multimeter testing battery circuit"
+  },
+  "projects/rc-car/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/rc-car/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "rc-car testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-4-67117b09.png",
+    "searchQuery": "3d printer with qr code label",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T00:19:10.487Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-cad-4-67117b09.png": "wa9tmy8iv9_1797822656434_file_tHZYO17y1H.PNG"
+    },
+    "uploadContentHash": "c6e325f47f30ab9ca9fb2cdb26366e0d854ac53e3fb4019f18ed086bd47858b1",
+    "caption": "3d printer with qr code label"
+  },
+  "projects/gear-torque-multiplier/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-5-aa5d2b7d.png",
+    "searchQuery": "digital scale weighing mcdonalds toy box",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-22T00:19:23.223Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-cad-5-aa5d2b7d.png": "wa9tmy8iv9_1797822656418_file_rY9RtAK5mz.PNG"
+    },
+    "uploadContentHash": "0747cf9e29ddb958a818670d7f50c2332629d3cbb3dc8e9a33d3f3a011f278f1",
+    "caption": "digital scale weighing mcdonalds toy box"
+  },
+  "projects/gear-torque-multiplier/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/final/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/final/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/final/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-final-3-6f0ae993.jpg",
+    "searchQuery": "white 3d printed gear mechanism model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:09:40.040Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-final-3-6f0ae993.jpg": "wa9tmy8iv9_1797822576438_file_seKKFV8lDK.JPG"
+    },
+    "uploadContentHash": "99f76f5548414120818fa272d64b17a51f1bd84110f570744d1a6342d4f0c71c",
+    "caption": "white 3d printed gear mechanism model"
+  },
+  "projects/gear-torque-multiplier/final/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/final/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-testing-3-67117b09.png",
+    "searchQuery": "3d printer with qr code label",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T03:11:01.781Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-testing-3-67117b09.png": "wa9tmy8iv9_1797822656434_file_tHZYO17y1H.PNG"
+    },
+    "uploadContentHash": "c6e325f47f30ab9ca9fb2cdb26366e0d854ac53e3fb4019f18ed086bd47858b1",
+    "caption": "3d printer with qr code label"
+  },
+  "projects/gear-torque-multiplier/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/gear-torque-multiplier/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "gear-torque-multiplier testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/cad/1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-1-13748f9a.png",
+    "searchQuery": "mechanical crankshaft assembly technical drawing",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:12:52.990Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-cad-1-13748f9a.png": "wa9tmy8iv9_1797813691416_file_04vRCjMM8F.png"
+    },
+    "uploadContentHash": "ceb4577b0a1efda8e1ae836e7f2e82f7ca2d11b55ebf9155816aed6f93bfee0d",
+    "caption": "mechanical crankshaft assembly technical drawing"
+  },
+  "projects/solidworks-projects/cad/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects cad engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/cad/3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-3-9a24ab90.png",
+    "searchQuery": "abstract wireframe geometric structure",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:26:31.677Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-cad-3-9a24ab90.png": "wa9tmy8iv9_1797816373084_file_fTiuTVX2fI.png"
+    },
+    "uploadContentHash": "ec7bacfb5d4d014d6ceff4777a36b8d419eb2d2497db91dab2bf0d4cb8de19d3",
+    "caption": "abstract wireframe geometric structure"
+  },
+  "projects/solidworks-projects/cad/4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-4-785822f5.png",
+    "searchQuery": "smart fitness tracker band with moon phases",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:26:39.558Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-cad-4-785822f5.png": "wa9tmy8iv9_1797816373090_file_ONJ_ivUaoy.png"
+    },
+    "uploadContentHash": "dbcd8bf3d46e552e246cd7dd2dc7f32c54081ddc1889575b4bf56a2596baf073",
+    "caption": "smart fitness tracker band with moon phases"
+  },
+  "projects/solidworks-projects/cad/5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-5-7263e01b.png",
+    "searchQuery": "3d cad geometric shapes wireframe design",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-21T01:26:45.420Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-cad-5-7263e01b.png": "wa9tmy8iv9_1797816373076_file_P9yCU2yKAo.png"
+    },
+    "uploadContentHash": "e1bd12a0c5dc02df890074487d4c8557f1f9bb4e7ed5b161bc5a37276ede0c1c",
+    "caption": "3d cad geometric shapes wireframe design"
+  },
+  "projects/solidworks-projects/assembly/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/assembly/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/assembly/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/assembly/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/assembly/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects assembly engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/final/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/final/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/final/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/final/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/final/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects final engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/testing/1": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/testing/2": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/testing/3": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/testing/4": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "projects/solidworks-projects/testing/5": {
+    "mediaType": "image",
+    "currentUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+    "searchQuery": "solidworks-projects testing engineering photo",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-12-20T04:03:13.844Z",
+    "lastUpdated": "2026-12-20T04:03:13.844Z"
+  },
+  "imported/image-1797742200717": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-assembly-1-2-de248e1f.png",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-assembly-1-2-de248e1f.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/conveyor-belt/assembly/1-2",
+    "createdAt": "2026-12-20T04:50:00.718Z",
+    "lastUpdated": "2026-12-20T04:50:00.718Z"
+  },
+  "imported/image-1797742214511": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-2-f858f95b.png",
+    "searchQuery": "industrial conveyor belt system diagram",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-cad-2-f858f95b.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/conveyor-belt/cad/2",
+    "createdAt": "2026-12-20T04:50:14.512Z",
+    "lastUpdated": "2026-12-20T04:50:14.512Z",
+    "caption": "industrial conveyor belt system diagram"
+  },
+  "imported/image-1797742529668": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-cad-1-ce1a4cea.png",
+    "searchQuery": "three-post metal mounting bracket assembly",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-cad-1-ce1a4cea.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/conveyor-belt/cad/1",
+    "createdAt": "2026-12-20T04:55:29.669Z",
+    "lastUpdated": "2026-12-20T04:55:29.669Z",
+    "caption": "three-post metal mounting bracket assembly"
+  },
+  "projects/conveyor-belt/testing/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-1-2-fe7b8496.png",
+    "searchQuery": "electrical converter device desk setup",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:291",
+    "createdAt": "2026-12-20T07:14:51.507Z",
+    "lastUpdated": "2026-12-20T07:14:55.001Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-1-2-fe7b8496.png": "wa9tmy8iv9_1797750885900_file_M2drefZQAO.PNG"
+    },
+    "uploadContentHash": "651878922966e925e2b328b69b7662911ab62a5d63b8e076de0ac5ad300919bf",
+    "caption": "electrical converter device desk setup"
+  },
+  "projects/conveyor-belt/testing/1-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-1-3-fe7b8496.png",
+    "searchQuery": "electrical converter device desk setup",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:291",
+    "createdAt": "2026-12-20T07:23:06.022Z",
+    "lastUpdated": "2026-12-20T07:23:07.999Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-1-3-fe7b8496.png": "wa9tmy8iv9_1797750885900_file_M2drefZQAO.PNG"
+    },
+    "uploadContentHash": "651878922966e925e2b328b69b7662911ab62a5d63b8e076de0ac5ad300919bf",
+    "caption": "electrical converter device desk setup"
+  },
+  "projects/conveyor-belt/testing/1-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-1-4-fe7b8496.png",
+    "searchQuery": "electrical converter device desk setup",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:291",
+    "createdAt": "2026-12-20T07:44:31.238Z",
+    "lastUpdated": "2026-12-20T07:44:33.188Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-1-4-fe7b8496.png": "wa9tmy8iv9_1797750885900_file_M2drefZQAO.PNG"
+    },
+    "uploadContentHash": "651878922966e925e2b328b69b7662911ab62a5d63b8e076de0ac5ad300919bf",
+    "caption": "electrical converter device desk setup"
+  },
+  "projects/conveyor-belt/testing/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-2-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:291",
+    "createdAt": "2026-12-20T07:49:36.480Z",
+    "lastUpdated": "2026-12-20T07:49:38.418Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-2-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "projects/conveyor-belt/testing/3-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-3-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:291",
+    "createdAt": "2026-12-20T07:54:25.964Z",
+    "lastUpdated": "2026-12-20T07:54:28.379Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-3-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "projects/conveyor-belt/testing/3-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-66861083.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:302",
+    "createdAt": "2026-12-20T08:05:58.313Z",
+    "lastUpdated": "2026-12-20T08:07:15.239Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG",
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-66861083.jpg": "wa9tmy8iv9_1797752954323_file_oMXF5zxmg-.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "imported/image-1797754038867": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-66861083.jpg",
+    "searchQuery": "color reference chart electrical wire manufacturer",
+    "alternatives": [
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-4-66861083.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/conveyor-belt/testing/3-4",
+    "createdAt": "2026-12-20T08:07:18.868Z",
+    "lastUpdated": "2026-12-20T08:07:18.868Z",
+    "caption": "color reference chart electrical wire manufacturer"
+  },
+  "projects/conveyor-belt/testing/3-5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-5-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:302",
+    "createdAt": "2026-12-20T08:13:39.061Z",
+    "lastUpdated": "2026-12-20T08:13:42.260Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-5-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "projects/conveyor-belt/testing/4-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-4-2-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:302",
+    "createdAt": "2026-12-20T08:14:00.871Z",
+    "lastUpdated": "2026-12-20T08:14:06.109Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-4-2-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "projects/conveyor-belt/testing/3-6": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-3-6-16e604bc.jpg",
+    "searchQuery": "color reference chart with digital scale",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:288",
+    "createdAt": "2026-12-20T08:17:43.704Z",
+    "lastUpdated": "2026-12-20T08:17:45.859Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-3-6-16e604bc.jpg": "wa9tmy8iv9_1797752954338_file_flzJB_sa-6.JPG"
+    },
+    "uploadContentHash": "86b42e67c878665946c186c5f98d17672ca3770ce903da2fe2b56424fd9449b7",
+    "caption": "color reference chart with digital scale"
+  },
+  "projects/conveyor-belt/testing/video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-testing-video-4a842efc.mp4",
+    "searchQuery": "fermerry electronics kit with laptop setup",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-12-20T19:11:21.124Z",
+    "lastUpdated": "2026-12-20T19:11:21.124Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-testing-video-4a842efc.mp4": "wa9tmy8iv9_1797793867113_file_9N-6-XB5zG.MP4"
+    },
+    "uploadContentHash": "4a842efc690c99d797840bef1dab80813f987c1166cf379e3a32afac24014876",
+    "caption": "fermerry electronics kit with laptop setup"
+  },
+  "projects/conveyor-belt/assembly/video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/projects-conveyor-belt-assembly-video-bd6a9d10.mov",
+    "searchQuery": "music production setup with remote control",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-12-20T19:43:57.394Z",
+    "lastUpdated": "2026-12-20T19:43:57.394Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-conveyor-belt-assembly-video-bd6a9d10.mov": "wa9tmy8iv9_1797795831632_file_CisHI52B2u.mov"
+    },
+    "uploadContentHash": "bd6a9d10d428d414c5227b856e855d812f4aa7ca7355b9b59a3d006333aa04ae",
+    "caption": "music production setup with remote control"
+  },
+  "imported/image-1797796874071": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-1-00080d1a.png",
+    "searchQuery": "mechanical gear assembly technical diagram",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-cad-1-00080d1a.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/cad/1",
+    "createdAt": "2026-12-20T20:01:14.071Z",
+    "lastUpdated": "2026-12-20T20:01:14.071Z",
+    "caption": "mechanical gear assembly technical diagram"
+  },
+  "projects/rc-car/cad/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-2-2-00080d1a.png",
+    "searchQuery": "mechanical gear assembly industrial machine",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:01:21.172Z",
+    "lastUpdated": "2026-12-20T20:01:23.120Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-2-2-00080d1a.png": "wa9tmy8iv9_1797796733627_file_Q48fcdC9I3.png"
+    },
+    "uploadContentHash": "be74e527693bd2901a7932fef9587b966d58770d39837aeea4b5b39ddc01c74d",
+    "caption": "mechanical gear assembly industrial machine"
+  },
+  "projects/rc-car/cad/2-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-2-3-00080d1a.png",
+    "searchQuery": "mechanical gear assembly industrial machine",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:01:39.534Z",
+    "lastUpdated": "2026-12-20T20:01:42.779Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-2-3-00080d1a.png": "wa9tmy8iv9_1797796733627_file_Q48fcdC9I3.png"
+    },
+    "uploadContentHash": "be74e527693bd2901a7932fef9587b966d58770d39837aeea4b5b39ddc01c74d",
+    "caption": "mechanical gear assembly industrial machine"
+  },
+  "projects/rc-car/cad/2-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-2-4-00080d1a.png",
+    "searchQuery": "mechanical gear assembly industrial machine",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:02:38.091Z",
+    "lastUpdated": "2026-12-20T20:02:41.194Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-cad-2-4-00080d1a.png": "wa9tmy8iv9_1797796733627_file_Q48fcdC9I3.png"
+    },
+    "uploadContentHash": "be74e527693bd2901a7932fef9587b966d58770d39837aeea4b5b39ddc01c74d",
+    "caption": "mechanical gear assembly industrial machine"
+  },
+  "imported/image-1797796972864": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-cad-3-54724508.png",
+    "searchQuery": "industrial cart with wheels 3d model",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-cad-3-54724508.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/cad/3",
+    "createdAt": "2026-12-20T20:02:52.865Z",
+    "lastUpdated": "2026-12-20T20:02:52.865Z",
+    "caption": "industrial cart with wheels 3d model"
+  },
+  "projects/rc-car/assembly/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-1-2-40110ef8.jpg",
+    "searchQuery": "diy robot with colorful wires and wheels",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-1-2-7c590801.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:08:34.329Z",
+    "lastUpdated": "2026-12-20T20:08:45.394Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-1-2-7c590801.jpg": "wa9tmy8iv9_1797797299975_file_cgPegWZm3D.jpg",
+      "/airo-assets/uploads/projects-rc-car-assembly-1-2-40110ef8.jpg": "wa9tmy8iv9_1797797299983_file_ula2lFHXPv.jpg"
+    },
+    "uploadContentHash": "8146f49a1f5a2b70b20490d083703c325cb46640656ff1a09be7ee6911a7f2b9",
+    "caption": "diy robot with colorful wires and wheels"
+  },
+  "imported/image-1797797326171": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-1-2-7c590801.jpg",
+    "searchQuery": "diy robot with straw wheels desk setup",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-1-2-7c590801.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/assembly/1-2",
+    "createdAt": "2026-12-20T20:08:46.172Z",
+    "lastUpdated": "2026-12-20T20:08:46.172Z",
+    "caption": "diy robot with straw wheels desk setup"
+  },
+  "imported/image-1797797504944": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-4-84ec2dae.jpg",
+    "searchQuery": "white 3d printed architectural model close-up",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-4-84ec2dae.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/assembly/4",
+    "createdAt": "2026-12-20T20:11:44.945Z",
+    "lastUpdated": "2026-12-20T20:11:44.945Z",
+    "caption": "white 3d printed architectural model close-up"
+  },
+  "imported/image-1797797513143": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-3-1e2cb3c0.jpg",
+    "searchQuery": "white 3d printed compartment organizer",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-3-1e2cb3c0.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/assembly/3",
+    "createdAt": "2026-12-20T20:11:53.145Z",
+    "lastUpdated": "2026-12-20T20:11:53.145Z",
+    "caption": "white 3d printed compartment organizer"
+  },
+  "projects/rc-car/assembly/1-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-1-3-edb27873.jpg",
+    "searchQuery": "digital multimeter testing battery voltage",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-1-3-2392d9d7.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:30:17.334Z",
+    "lastUpdated": "2026-12-20T20:31:29.940Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-assembly-1-3-2392d9d7.jpg": "wa9tmy8iv9_1797798611521_file_70GAcTfMxr.JPG",
+      "/airo-assets/uploads/projects-rc-car-assembly-1-3-edb27873.jpg": "wa9tmy8iv9_1797798678760_file_rZUo-8RGyK.JPG"
+    },
+    "uploadContentHash": "de5a58d6c36d9d8583b44018bd96affbea65887893d90d2601ca626571b2e637",
+    "caption": "digital multimeter testing battery voltage"
+  },
+  "imported/image-1797798690465": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-assembly-1-3-2392d9d7.jpg",
+    "searchQuery": "digital multimeter with testing probes batteries",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-assembly-1-3-2392d9d7.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/assembly/1-3",
+    "createdAt": "2026-12-20T20:31:30.465Z",
+    "lastUpdated": "2026-12-20T20:31:30.465Z",
+    "caption": "digital multimeter with testing probes batteries"
+  },
+  "projects/rc-car/final/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-1-2-8c8766ae.jpg",
+    "searchQuery": "diy robot car with colorful wires",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-final-1-2-a1a737c6.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:36:59.924Z",
+    "lastUpdated": "2026-12-20T21:34:13.984Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-1-2-8c8766ae.jpg": "wa9tmy8iv9_1797799003076_file_S3vQo_MJLo.JPG",
+      "/airo-assets/uploads/projects-rc-car-final-1-2-a1a737c6.jpg": "wa9tmy8iv9_1797799336369_file_kLImbk3LXY.jpg"
+    },
+    "uploadContentHash": "e1cdb3d2edaea5acb2db1e6fe090da963ed9903ec563f9466960058d809abffe",
+    "caption": "diy robot car with colorful wires"
+  },
+  "projects/rc-car/testing/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-testing-1-2-a1a737c6.jpg",
+    "searchQuery": "electronics workbench with multimeter testing circuit",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-testing-1-2-8c8766ae.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:48:32.744Z",
+    "lastUpdated": "2026-12-20T21:02:32.226Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-testing-1-2-a1a737c6.jpg": "wa9tmy8iv9_1797799336369_file_kLImbk3LXY.jpg",
+      "/airo-assets/uploads/projects-rc-car-testing-1-2-8c8766ae.jpg": "wa9tmy8iv9_1797799003076_file_S3vQo_MJLo.JPG"
+    },
+    "uploadContentHash": "481b94f92939d5b6a0a8344dd7bbd44c4a3bcc3d71c4aa19eead0675fce0ef24",
+    "caption": "electronics workbench with multimeter testing circuit"
+  },
+  "projects/rc-car/final/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-3-2-b91bdf47.png",
+    "searchQuery": "rc car components and electronics list",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T20:55:33.126Z",
+    "lastUpdated": "2026-12-20T20:55:34.480Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-3-2-b91bdf47.png": "wa9tmy8iv9_1797800105510_file_vPoEkCzBv6.png"
+    },
+    "uploadContentHash": "76566b5c94203c8abd4626d63dbc296ae94936d64fd7f5fb478f15764e026e2b",
+    "caption": "rc car components and electronics list"
+  },
+  "imported/image-1797800456549": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-4-dd843524.png",
+    "searchQuery": "python code robot motor control logic",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-final-4-dd843524.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/final/4",
+    "createdAt": "2026-12-20T21:00:56.550Z",
+    "lastUpdated": "2026-12-20T21:00:56.550Z",
+    "caption": "python code robot motor control logic"
+  },
+  "projects/rc-car/final/5-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-5-2-dd843524.png",
+    "searchQuery": "python code robot motor control logic",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-final-5-72537e03.png"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T21:01:02.309Z",
+    "lastUpdated": "2026-12-20T21:01:04.070Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-rc-car-final-5-2-dd843524.png": "wa9tmy8iv9_1797800408958_file_ViuoV_d7i5.png"
+    },
+    "uploadContentHash": "deb681ee88a4e5e18fe4da3f3531c8e6cb930471d0144271554fe094d4983cee",
+    "caption": "python code robot motor control logic"
+  },
+  "imported/image-1797800553918": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-testing-1-2-8c8766ae.jpg",
+    "searchQuery": "diy robot car with colorful wires",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-testing-1-2-8c8766ae.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/testing/1-2",
+    "createdAt": "2026-12-20T21:02:33.919Z",
+    "lastUpdated": "2026-12-20T21:02:33.919Z",
+    "caption": "diy robot car with colorful wires"
+  },
+  "imported/image-1797802322831": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-rc-car-final-1-2-a1a737c6.jpg",
+    "searchQuery": "electronics workbench with multimeter and batteries",
+    "alternatives": [
+      "/airo-assets/uploads/projects-rc-car-final-1-2-a1a737c6.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car/final/1-2",
+    "createdAt": "2026-12-20T21:32:02.831Z",
+    "lastUpdated": "2026-12-20T21:32:02.831Z",
+    "caption": "electronics workbench with multimeter and batteries"
+  },
+  "projects/pill-dispenser/cad/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-3fcac0cf.png",
+    "searchQuery": "industrial bucket container technical drawing",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg",
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-10c3bbe8.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T21:53:05.448Z",
+    "lastUpdated": "2026-12-20T22:00:48.827Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-10c3bbe8.png": "wa9tmy8iv9_1797803550021_file_luE7h6rk2S.png",
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg": "wa9tmy8iv9_1797803660354_file_b5oqj3byMc.jpg",
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-3fcac0cf.png": "wa9tmy8iv9_1797803550014_file_T_xkSu9GCk.png"
+    },
+    "uploadContentHash": "ed7932fc91b748bfb37c0ccad34e37ef8bb195167a0a608e849d632770ff229e",
+    "caption": "industrial bucket container technical drawing"
+  },
+  "projects/pill-dispenser/assembly/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-assembly-2-2-98424cae.jpg",
+    "searchQuery": "3d printed white fan prototype desk",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T21:54:31.822Z",
+    "lastUpdated": "2026-12-20T21:54:33.952Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-assembly-2-2-98424cae.jpg": "wa9tmy8iv9_1797803660346_file_NP3T9etm1n.jpg"
+    },
+    "uploadContentHash": "9d250ab390b254595954aac15e446bcccbbb292a8ab796de2483b547237271fa",
+    "caption": "3d printed white fan prototype desk"
+  },
+  "imported/image-1797803681989": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-10c3bbe8.png",
+    "searchQuery": "technical drawing cabinet with dimensions",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-10c3bbe8.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/pill-dispenser/cad/3-2",
+    "createdAt": "2026-12-20T21:54:41.991Z",
+    "lastUpdated": "2026-12-20T21:54:41.991Z",
+    "caption": "technical drawing cabinet with dimensions"
+  },
+  "projects/pill-dispenser/cad/5-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-5-2-8bca0fca.png",
+    "searchQuery": "mechanical gear with radiating blades",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T21:56:26.399Z",
+    "lastUpdated": "2026-12-20T21:56:28.110Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-cad-5-2-8bca0fca.png": "wa9tmy8iv9_1797803775281_file_PD28GVtSSj.png"
+    },
+    "uploadContentHash": "769e0bbdee2142724c23a83174e0fc84a4b283b9d801254442805a5cd37feb06",
+    "caption": "mechanical gear with radiating blades"
+  },
+  "imported/image-1797804049625": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/imported-image-1797804049625-3fcac0cf.png",
+    "searchQuery": "industrial bucket container technical drawing",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg"
+    ],
+    "userModified": true,
+    "displacedFrom": "projects/pill-dispenser/cad/3-2",
+    "createdAt": "2026-12-20T22:00:49.626Z",
+    "lastUpdated": "2026-12-20T22:01:03.882Z",
+    "uploadSources": {
+      "/airo-assets/uploads/imported-image-1797804049625-3fcac0cf.png": "wa9tmy8iv9_1797803550014_file_T_xkSu9GCk.png"
+    },
+    "uploadContentHash": "ed7932fc91b748bfb37c0ccad34e37ef8bb195167a0a608e849d632770ff229e",
+    "caption": "industrial bucket container technical drawing"
+  },
+  "imported/image-1797804065067": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/imported-image-1797804065067-3fcac0cf.png",
+    "searchQuery": "industrial bucket container technical drawing",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg"
+    ],
+    "userModified": true,
+    "displacedFrom": "imported/image-1797804049625",
+    "createdAt": "2026-12-20T22:01:05.068Z",
+    "lastUpdated": "2026-12-20T22:01:15.023Z",
+    "uploadSources": {
+      "/airo-assets/uploads/imported-image-1797804065067-3fcac0cf.png": "wa9tmy8iv9_1797803550014_file_T_xkSu9GCk.png"
+    },
+    "uploadContentHash": "ed7932fc91b748bfb37c0ccad34e37ef8bb195167a0a608e849d632770ff229e",
+    "caption": "industrial bucket container technical drawing"
+  },
+  "imported/image-1797804075684": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/imported-image-1797804075684-8bca0fca.png",
+    "searchQuery": "mechanical gear with radiating blades",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg"
+    ],
+    "userModified": true,
+    "displacedFrom": "imported/image-1797804065067",
+    "createdAt": "2026-12-20T22:01:15.685Z",
+    "lastUpdated": "2026-12-20T22:01:39.664Z",
+    "uploadSources": {
+      "/airo-assets/uploads/imported-image-1797804075684-8bca0fca.png": "wa9tmy8iv9_1797803775281_file_PD28GVtSSj.png"
+    },
+    "uploadContentHash": "769e0bbdee2142724c23a83174e0fc84a4b283b9d801254442805a5cd37feb06",
+    "caption": "mechanical gear with radiating blades"
+  },
+  "imported/image-1797804101125": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg",
+    "searchQuery": "white 3d printed fan with blue center",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-cad-3-2-ce9e698d.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1797804075684",
+    "createdAt": "2026-12-20T22:01:41.126Z",
+    "lastUpdated": "2026-12-20T22:01:41.126Z",
+    "caption": "white 3d printed fan with blue center"
+  },
+  "projects/pill-dispenser/final/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-1-2-b8cdd083.jpg",
+    "searchQuery": "diy wind turbine model with red blades",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T22:09:40.025Z",
+    "lastUpdated": "2026-12-20T22:09:43.520Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-1-2-b8cdd083.jpg": "wa9tmy8iv9_1797804575435_file_hcXBMfFqok.JPG"
+    },
+    "uploadContentHash": "325371cc0746e06773b5198b2829bd9da603c3b182dc78dbd38312c780e01e1d",
+    "caption": "diy wind turbine model with red blades"
+  },
+  "projects/pill-dispenser/final/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-3-2-17ff08bf.png",
+    "searchQuery": "pill dispenser components and electronics list",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T22:14:32.953Z",
+    "lastUpdated": "2026-12-20T22:14:34.451Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-3-2-17ff08bf.png": "wa9tmy8iv9_1797804855990_file_7j3K8F-K6W.png"
+    },
+    "uploadContentHash": "a4806e7db6698384dc422c8c9cf7de1bbb7692f06a6a864445da1f146fc11de6",
+    "caption": "pill dispenser components and electronics list"
+  },
+  "imported/image-1797805011713": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-4-41393817.png",
+    "searchQuery": "python code alert system with sensor logic",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-final-4-41393817.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/pill-dispenser/final/4",
+    "createdAt": "2026-12-20T22:16:51.714Z",
+    "lastUpdated": "2026-12-20T22:16:51.714Z",
+    "caption": "python code alert system with sensor logic"
+  },
+  "projects/pill-dispenser/final/5-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-pill-dispenser-final-5-2-41393817.png",
+    "searchQuery": "python code alert system with sensor logic",
+    "alternatives": [
+      "/airo-assets/uploads/projects-pill-dispenser-final-5-92d83cf9.png"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-20T22:17:04.699Z",
+    "lastUpdated": "2026-12-20T22:17:06.777Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-pill-dispenser-final-5-2-41393817.png": "wa9tmy8iv9_1797804964295_file_2uzXVbZNuk.png"
+    },
+    "uploadContentHash": "de3fb43a849fbc6b3aff38c234393f593bd68e9c90eb090ee8f9f8d1470c5ed5",
+    "caption": "python code alert system with sensor logic"
+  },
+  "projects/hand-crank-generator/cad/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-hand-crank-generator-cad-2-2-5177a42d.png",
+    "searchQuery": "minimalist clock face without numbers",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T00:42:11.685Z",
+    "lastUpdated": "2026-12-21T00:42:13.219Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-hand-crank-generator-cad-2-2-5177a42d.png": "wa9tmy8iv9_1797813683743_file_5eYFNUo1LB.png"
+    },
+    "uploadContentHash": "f6affdb67a146b886376d90cec4e6c2faf4eee458f45b2ee178843f662c0d9f2",
+    "caption": "minimalist clock face without numbers"
+  },
+  "projects/solidworks-projects/cad/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-4dc0a0cd.png",
+    "searchQuery": "3d mechanical robot head bounding box",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-0615034d.jpg",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-6ef1590a.jpg",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-7b8e8cb0.png",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-8f1192f0.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T01:26:24.025Z",
+    "lastUpdated": "2026-12-21T03:06:26.835Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-4dc0a0cd.png": "wa9tmy8iv9_1797816373087_file_WoOxvhrIJy.png",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-8f1192f0.png": "wa9tmy8iv9_1797816890963_file_-rw3-Owr5I.png",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-7b8e8cb0.png": "wa9tmy8iv9_1797817008058_file_ORIsPaoHt4.png",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-6ef1590a.jpg": "wa9tmy8iv9_1797817117870_file_tQSQEJ1NqI.jpg",
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-0615034d.jpg": "wa9tmy8iv9_1797818679252_file_mHKG1Sxte1.JPG"
+    },
+    "uploadContentHash": "e9152e258bab1fae7d552e205084856b85db73ecbd2e9e47b4888ed45ec9cca7",
+    "caption": "3d mechanical robot head bounding box"
+  },
+  "projects/personal-rocket/cad/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-1-2-182cf5da.png",
+    "searchQuery": "solidworks 3d cone model cad software",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-2cd58a6b.jpg",
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-78f1593f.jpg",
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-413b3a6d.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T01:34:57.647Z",
+    "lastUpdated": "2026-12-21T03:03:03.894Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-182cf5da.png": "wa9tmy8iv9_1797816890968_file_GXbO5ygINJ.png",
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-413b3a6d.png": "wa9tmy8iv9_1797817008066_file_ClwcDexnnB.png",
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-78f1593f.jpg": "wa9tmy8iv9_1797817117856_file_nyQ8cOskJh.jpg",
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-2cd58a6b.jpg": "wa9tmy8iv9_1797818679260_file_kr0NONph9e.JPG"
+    },
+    "uploadContentHash": "1f4425e7e8c19d4f36185d7898b5bc5bed9234071443cee7cd409b9e976d6d28",
+    "caption": "solidworks 3d cone model cad software"
+  },
+  "imported/image-1797817040034": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-8f1192f0.png",
+    "searchQuery": "solidworks cad cylindrical rocket nozzle design",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-8f1192f0.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/solidworks-projects/cad/2-2",
+    "createdAt": "2026-12-21T01:37:20.035Z",
+    "lastUpdated": "2026-12-21T01:37:20.035Z",
+    "caption": "solidworks cad cylindrical rocket nozzle design"
+  },
+  "projects/personal-rocket/testing/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-3-2-8c5611a6.jpg",
+    "searchQuery": "digital scale displaying weight measurement",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-2-bc8d8796.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T01:37:24.895Z",
+    "lastUpdated": "2026-12-21T02:05:09.228Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-2-bc8d8796.png": "wa9tmy8iv9_1797817008070_file_aScbb6cSts.png",
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-2-8c5611a6.jpg": "wa9tmy8iv9_1797818679244_file_ZNEZ62IWJL.JPG"
+    },
+    "uploadContentHash": "fac07e5c8d8ff12f57c3e14a041ed3d11084a2679c7e1d1eeecf4ca950754a8a",
+    "caption": "digital scale displaying weight measurement"
+  },
+  "imported/image-1797817126541": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-1-2-413b3a6d.png",
+    "searchQuery": "rocket velocity magnitude visualization heatmap",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-413b3a6d.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/personal-rocket/cad/1-2",
+    "createdAt": "2026-12-21T01:38:46.542Z",
+    "lastUpdated": "2026-12-21T01:38:46.542Z",
+    "caption": "rocket velocity magnitude visualization heatmap"
+  },
+  "imported/image-1797817138416": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-7b8e8cb0.png",
+    "searchQuery": "aerodynamic flow visualization heat map",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-7b8e8cb0.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/solidworks-projects/cad/2-2",
+    "createdAt": "2026-12-21T01:38:58.418Z",
+    "lastUpdated": "2026-12-21T01:38:58.418Z",
+    "caption": "aerodynamic flow visualization heat map"
+  },
+  "imported/image-1797818686315": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-1-2-78f1593f.jpg",
+    "searchQuery": "model rocket on grass field",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-78f1593f.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/personal-rocket/cad/1-2",
+    "createdAt": "2026-12-21T02:04:46.316Z",
+    "lastUpdated": "2026-12-21T02:04:46.316Z",
+    "caption": "model rocket on grass field"
+  },
+  "imported/image-1797818699871": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-6ef1590a.jpg",
+    "searchQuery": "hand holding black pipe section outdoors",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-6ef1590a.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/solidworks-projects/cad/2-2",
+    "createdAt": "2026-12-21T02:04:59.871Z",
+    "lastUpdated": "2026-12-21T02:04:59.871Z",
+    "caption": "hand holding black pipe section outdoors"
+  },
+  "imported/image-1797818709950": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-3-2-bc8d8796.png",
+    "searchQuery": "rocket velocity magnitude thermal visualization",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-2-bc8d8796.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/personal-rocket/testing/3-2",
+    "createdAt": "2026-12-21T02:05:09.951Z",
+    "lastUpdated": "2026-12-21T02:05:09.951Z",
+    "caption": "rocket velocity magnitude thermal visualization"
+  },
+  "imported/image-1797822186119": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/imported-image-1797822186119-182cf5da.png",
+    "searchQuery": "solidworks cad cone 3d model",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-2cd58a6b.jpg"
+    ],
+    "userModified": true,
+    "displacedFrom": "projects/personal-rocket/cad/1-2",
+    "createdAt": "2026-12-21T03:03:06.120Z",
+    "lastUpdated": "2026-12-21T03:03:12.922Z",
+    "uploadSources": {
+      "/airo-assets/uploads/imported-image-1797822186119-182cf5da.png": "wa9tmy8iv9_1797816890968_file_GXbO5ygINJ.png"
+    },
+    "uploadContentHash": "1f4425e7e8c19d4f36185d7898b5bc5bed9234071443cee7cd409b9e976d6d28",
+    "caption": "solidworks cad cone 3d model"
+  },
+  "imported/image-1797822193516": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-cad-1-2-2cd58a6b.jpg",
+    "searchQuery": "white and red toy rocket on desk",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-cad-1-2-2cd58a6b.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1797822186119",
+    "createdAt": "2026-12-21T03:03:13.517Z",
+    "lastUpdated": "2026-12-21T03:03:13.517Z",
+    "caption": "white and red toy rocket on desk"
+  },
+  "projects/personal-rocket/assembly/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-78f1593f.jpg",
+    "searchQuery": "model rocket on grass field",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-2cd58a6b.jpg",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T03:04:17.962Z",
+    "lastUpdated": "2026-12-21T05:57:44.734Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-78f1593f.jpg": "wa9tmy8iv9_1797817117856_file_nyQ8cOskJh.jpg",
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-2cd58a6b.jpg": "wa9tmy8iv9_1797818679260_file_kr0NONph9e.JPG"
+    },
+    "uploadContentHash": "46cbd5da2f3cf7fea1cd0443aecdc8123616f04dac60be7f2485b739c3c718d0",
+    "caption": "model rocket on grass field"
+  },
+  "imported/image-1797822388499": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-0615034d.jpg",
+    "searchQuery": "model rocket engine d12-5 package contents",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-cad-2-2-0615034d.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/solidworks-projects/cad/2-2",
+    "createdAt": "2026-12-21T03:06:28.500Z",
+    "lastUpdated": "2026-12-21T03:06:28.500Z",
+    "caption": "model rocket engine d12-5 package contents"
+  },
+  "projects/gear-torque-multiplier/cad/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-2-2-4564cd0c.png",
+    "searchQuery": "mechanical gears interlocking technical diagram",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T03:08:29.477Z",
+    "lastUpdated": "2026-12-21T03:08:30.917Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-cad-2-2-4564cd0c.png": "wa9tmy8iv9_1797822482185_file_m_A1dpYaI1.png"
+    },
+    "uploadContentHash": "3771b8cd71d581d65b6951e466df40f2d3c7b7781a83f7e7e30a6dd76afd92b4",
+    "caption": "mechanical gears interlocking technical diagram"
+  },
+  "projects/gear-torque-multiplier/testing/4-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-testing-4-2-aa5d2b7d.png",
+    "searchQuery": "digital scale weighing mcdonalds toy box",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T03:11:11.333Z",
+    "lastUpdated": "2026-12-21T03:11:13.377Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-testing-4-2-aa5d2b7d.png": "wa9tmy8iv9_1797822656418_file_rY9RtAK5mz.PNG"
+    },
+    "uploadContentHash": "0747cf9e29ddb958a818670d7f50c2332629d3cbb3dc8e9a33d3f3a011f278f1",
+    "caption": "digital scale weighing mcdonalds toy box"
+  },
+  "imported/image-1797832666285": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/imported-image-1797832666285-78f1593f.jpg",
+    "searchQuery": "model rocket on grass field",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-2cd58a6b.jpg"
+    ],
+    "userModified": true,
+    "displacedFrom": "projects/personal-rocket/assembly/1-2",
+    "createdAt": "2026-12-21T05:57:46.286Z",
+    "lastUpdated": "2026-12-21T05:58:04.224Z",
+    "uploadSources": {
+      "/airo-assets/uploads/imported-image-1797832666285-78f1593f.jpg": "wa9tmy8iv9_1797817117856_file_nyQ8cOskJh.jpg"
+    },
+    "uploadContentHash": "46cbd5da2f3cf7fea1cd0443aecdc8123616f04dac60be7f2485b739c3c718d0",
+    "caption": "model rocket on grass field"
+  },
+  "imported/image-1797832684893": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-2cd58a6b.jpg",
+    "searchQuery": "white rocket model red fins desk",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-assembly-1-2-2cd58a6b.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "imported/image-1797832666285",
+    "createdAt": "2026-12-21T05:58:04.895Z",
+    "lastUpdated": "2026-12-21T05:58:04.895Z",
+    "caption": "white rocket model red fins desk"
+  },
+  "projects/snowblower-go-cart/cad/1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-cad-1-2-a79e32cb.png",
+    "searchQuery": "solidworks cad 3d mechanical part design",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T06:08:06.680Z",
+    "lastUpdated": "2026-12-21T06:08:08.658Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-cad-1-2-a79e32cb.png": "wa9tmy8iv9_1797833269296_file_qjxGUpurx4.png"
+    },
+    "uploadContentHash": "db7a246fa76d7a08c9bda837e84591bf33689624f75beb97f8c3092515669313",
+    "caption": "solidworks cad 3d mechanical part design"
+  },
+  "projects/snowblower-go-cart/assembly/4-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-assembly-4-2-65af1cdf.jpg",
+    "searchQuery": "vintage electrical plugs wooden handles concrete floor",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T06:11:23.303Z",
+    "lastUpdated": "2026-12-21T06:11:25.595Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-assembly-4-2-65af1cdf.jpg": "wa9tmy8iv9_1797833277848_file_GVh_C41v0T.jpg"
+    },
+    "uploadContentHash": "df76555f41028f5ff4215366f55d7a4592e891e1a5429de2c12897d7ce243439",
+    "caption": "vintage electrical plugs wooden handles concrete floor"
+  },
+  "projects/snowblower-go-cart/final/2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-snowblower-go-cart-final-2-2-7b66da50.jpg",
+    "searchQuery": "cluttered garage with snow removal equipment",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:279",
+    "createdAt": "2026-12-21T06:15:47.681Z",
+    "lastUpdated": "2026-12-21T06:15:50.007Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-snowblower-go-cart-final-2-2-7b66da50.jpg": "wa9tmy8iv9_1797833269308_file_iNwVi_3bTj.jpg"
+    },
+    "uploadContentHash": "1dcd12f15be42bb38bf1a22e811be7f81979bdced7258c072cf17a466449f675",
+    "caption": "cluttered garage with snow removal equipment"
+  },
+  "imported/image-1797833917541": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1585548505",
+    "searchQuery": "automated laboratory assembly line system",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1585548505"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/conveyor-belt",
+    "createdAt": "2026-12-21T06:18:37.542Z",
+    "lastUpdated": "2026-12-21T06:18:37.542Z",
+    "caption": "automated laboratory assembly line system"
+  },
+  "imported/image-1797833939048": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2077222628",
+    "searchQuery": "students building robotics project together",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2077222628"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/hand-crank-generator",
+    "createdAt": "2026-12-21T06:18:59.049Z",
+    "lastUpdated": "2026-12-21T06:18:59.049Z",
+    "caption": "students building robotics project together"
+  },
+  "imported/image-1797833961838": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2250981598",
+    "searchQuery": "hands holding weekly pill organizer",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2250981598"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/pill-dispenser",
+    "createdAt": "2026-12-21T06:19:21.838Z",
+    "lastUpdated": "2026-12-21T06:19:21.838Z",
+    "caption": "hands holding weekly pill organizer"
+  },
+  "imported/image-1797833977471": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1470573268",
+    "searchQuery": "space shuttle launching with rocket boosters",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1470573268"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/personal-rocket",
+    "createdAt": "2026-12-21T06:19:37.472Z",
+    "lastUpdated": "2026-12-21T06:19:37.472Z",
+    "caption": "space shuttle launching with rocket boosters"
+  },
+  "imported/image-1797834006276": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276541617",
+    "searchQuery": "homemade go-kart frame workshop garage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2276541617"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/snowblower-go-cart",
+    "createdAt": "2026-12-21T06:20:06.278Z",
+    "lastUpdated": "2026-12-21T06:20:06.278Z",
+    "caption": "homemade go-kart frame workshop garage"
+  },
+  "imported/image-1797834025707": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2237681248",
+    "searchQuery": "rc car chassis and racing tires displayed",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2237681248"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/rc-car",
+    "createdAt": "2026-12-21T06:20:25.709Z",
+    "lastUpdated": "2026-12-21T06:20:25.709Z",
+    "caption": "rc car chassis and racing tires displayed"
+  },
+  "imported/image-1797834037738": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2174654991",
+    "searchQuery": "metal gears and bearings mechanical assembly",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2174654991"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/gear-torque-multiplier",
+    "createdAt": "2026-12-21T06:20:37.739Z",
+    "lastUpdated": "2026-12-21T06:20:37.739Z",
+    "caption": "metal gears and bearings mechanical assembly"
+  },
+  "projects/gear-torque-multiplier/cad/3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-gear-torque-multiplier-cad-3-2-6f0ae993.jpg",
+    "searchQuery": "white 3d printed gear mechanism model",
+    "alternatives": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:246",
+    "createdAt": "2026-12-22T00:18:50.245Z",
+    "lastUpdated": "2026-12-22T00:18:51.632Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-gear-torque-multiplier-cad-3-2-6f0ae993.jpg": "wa9tmy8iv9_1797822576438_file_seKKFV8lDK.JPG"
+    },
+    "uploadContentHash": "99f76f5548414120818fa272d64b17a51f1bd84110f570744d1a6342d4f0c71c",
+    "caption": "white 3d printed gear mechanism model"
+  },
+  "projects/solidworks-projects/assembly/1-2": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1418201298",
+    "searchQuery": "architect reviewing 3d building design model",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-assembly-1-2-13748f9a.png",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:246",
+    "createdAt": "2026-12-22T00:24:28.906Z",
+    "lastUpdated": "2026-12-22T00:34:43.926Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-solidworks-projects-assembly-1-2-13748f9a.png": "wa9tmy8iv9_1797813691416_file_04vRCjMM8F.png"
+    },
+    "uploadContentHash": "ceb4577b0a1efda8e1ae836e7f2e82f7ca2d11b55ebf9155816aed6f93bfee0d",
+    "caption": "architect reviewing 3d building design model"
+  },
+  "imported/image-1797899685599": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-solidworks-projects-assembly-1-2-13748f9a.png",
+    "searchQuery": "mechanical crankshaft assembly technical drawing",
+    "alternatives": [
+      "/airo-assets/uploads/projects-solidworks-projects-assembly-1-2-13748f9a.png"
+    ],
+    "userModified": false,
+    "displacedFrom": "projects/solidworks-projects/assembly/1-2",
+    "createdAt": "2026-12-22T00:34:45.599Z",
+    "lastUpdated": "2026-12-22T00:34:45.599Z",
+    "caption": "mechanical crankshaft assembly technical drawing"
+  },
+  "projects/personal-rocket/testing/3-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-3-3-bc8d8796.png",
+    "searchQuery": "rocket velocity magnitude thermal visualization",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-44bd00d8.jpg"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:246",
+    "createdAt": "2026-12-22T22:13:06.971Z",
+    "lastUpdated": "2026-12-22T22:13:09.595Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-3-bc8d8796.png": "wa9tmy8iv9_1797817008070_file_aScbb6cSts.png"
+    },
+    "uploadContentHash": "f35030c4ce2665316f65d4ff5354edf0df0064cdc95c68abd5ff91aca4bc874a",
+    "caption": "rocket velocity magnitude thermal visualization"
+  },
+  "projects/personal-rocket/testing/3-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/projects-personal-rocket-testing-3-4-bc8d8796.png",
+    "searchQuery": "rocket velocity magnitude thermal visualization",
+    "alternatives": [
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-44bd00d8.jpg"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/projects/[slug].tsx:246",
+    "createdAt": "2026-12-22T22:54:23.841Z",
+    "lastUpdated": "2026-12-22T22:54:27.598Z",
+    "uploadSources": {
+      "/airo-assets/uploads/projects-personal-rocket-testing-3-4-bc8d8796.png": "wa9tmy8iv9_1797817008070_file_aScbb6cSts.png"
+    },
+    "uploadContentHash": "f35030c4ce2665316f65d4ff5354edf0df0064cdc95c68abd5ff91aca4bc874a",
+    "caption": "rocket velocity magnitude thermal visualization"
+  }
+}
