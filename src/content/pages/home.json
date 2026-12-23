@@ -3,12 +3,12 @@
     "eyebrow": "// PORTFOLIO_v2.0",
     "name1": "DELANI",
     "name2": "HANSON",
-    "subtitle": "Mechanical Engineering Student",
-    "description": "I design, build, and test hardware, from a hand-crank generator to a rocket in progress. I'm looking for a Summer 2027 engineering internship.",
+    "subtitle": "Mechanical & Aerospace Engineer",
+    "description": "Designing propulsion systems, autonomous vehicles, and precision structures that operate at the edge of what's possible.",
     "ctaPrimary": "View Projects",
     "ctaSecondary": "Download Resume",
     "statusLabel": "// STATUS",
-    "statusValue": "SEEKING SUMMER 2027 INTERNSHIP"
+    "statusValue": "AVAILABLE FOR HIRE"
   },
   "projects": {
     "eyebrow": "// SELECTED_WORK",
@@ -17,39 +17,39 @@
     "items": [
       {
         "id": "proj-1",
-        "title": "Four-Phase AC Generator",
-        "description": "A hand-crank, four-phase AC generator built from scratch. I wound the coils by hand, 3D printed the parts, and wired a full-wave bridge rectifier to turn the output into DC.",
+        "title": "Liquid Propellant Engine Design",
+        "description": "Full-cycle design and analysis of a bipropellant rocket engine, including combustion chamber geometry, nozzle optimization, and thrust vector control.",
         "tags": [
-          "SolidWorks",
-          "Electromechanical",
-          "Testing",
-          "Fabrication"
+          "CFD",
+          "Thermodynamics",
+          "CAD",
+          "MATLAB"
         ],
-        "image": "/airo-assets/images/projects/hand-crank-generator"
+        "image": "/airo-assets/images/projects/liquid-propellant-engine"
       },
       {
         "id": "proj-2",
-        "title": "Phone-Controlled RC Car",
-        "description": "A phone-controlled RC car that took three designs to get right, going from a heavy, underpowered first prototype to a working car with suspension, Bluetooth control, and a single battery pack.",
+        "title": "Autonomous UAV Navigation System",
+        "description": "Developed onboard navigation algorithms for GPS-denied environments using sensor fusion, LiDAR mapping, and real-time path planning.",
         "tags": [
-          "Raspberry Pi Pico",
-          "Motor Control",
-          "SolidWorks",
-          "Wiring"
+          "Python",
+          "ROS",
+          "Avionics",
+          "Embedded"
         ],
-        "image": "/airo-assets/images/projects/rc-car"
+        "image": "/airo-assets/images/projects/uav-navigation"
       },
       {
         "id": "proj-3",
-        "title": "Scratch-Built Rocket",
-        "description": "A scratch-built model rocket I designed in SolidWorks and analyzed with CFD. My first rocket launched but was too heavy to lift off, so I built a second one and calculated its predicted altitude: 90.44 m with a D12-5 engine.",
+        "title": "CNC Machined Structural Component",
+        "description": "Designed and manufactured a flight-critical structural bracket using topology optimization, FEA validation, and 5-axis CNC machining.",
         "tags": [
-          "Rocketry",
-          "CFD",
           "SolidWorks",
-          "Fabrication"
+          "FEA",
+          "CAD/CAM",
+          "GD&T"
         ],
-        "image": "/airo-assets/images/projects/personal-rocket"
+        "image": "/airo-assets/images/projects/cnc-structural"
       }
     ]
   },
@@ -66,81 +66,81 @@
       },
       {
         "id": "sk-3",
-        "name": "Raspberry Pi Pico"
+        "name": "Python"
       },
       {
         "id": "sk-4",
-        "name": "Motor Control"
+        "name": "CFD"
       },
       {
         "id": "sk-5",
-        "name": "Sensor Integration"
+        "name": "FEA"
       },
       {
         "id": "sk-6",
-        "name": "Welding"
+        "name": "CAD/CAM"
       },
       {
         "id": "sk-7",
-        "name": "Machining"
+        "name": "Rocketry"
       },
       {
         "id": "sk-8",
-        "name": "3D Printing"
+        "name": "Avionics"
       },
       {
         "id": "sk-9",
-        "name": "Prototyping"
+        "name": "ANSYS"
       },
       {
         "id": "sk-10",
-        "name": "Performance Testing"
+        "name": "GD&T"
       },
       {
         "id": "sk-11",
-        "name": "AC Rectification"
+        "name": "Embedded C"
       },
       {
         "id": "sk-12",
-        "name": "Microsoft Excel"
+        "name": "ROS"
       },
       {
         "id": "sk-13",
-        "name": "Hand & Power Tools"
+        "name": "Thermodynamics"
       },
       {
         "id": "sk-14",
-        "name": "Custom Fabrication"
+        "name": "Structural Analysis"
       }
     ]
   },
   "cta": {
     "eyebrow": "// INITIATE_CONTACT",
-    "heading": "Looking for a Summer 2027 Internship",
-    "description": "I'm a mechanical engineering student who learns by building. If you have an internship that fits, I'd love to talk.",
+    "heading": "Ready to Build Something Extraordinary?",
+    "description": "Whether it's a propulsion challenge, a complex system design, or a mission-critical component — let's engineer it together.",
     "ctaPrimary": "Get In Touch",
     "ctaSecondary": "About Me"
   },
   "stats": [
     {
       "id": "stat-1",
-      "value": "8",
-      "label": "Projects Documented"
+      "value": "10+",
+      "label": "Engineering Projects"
     },
     {
       "id": "stat-2",
-      "value": "3.47",
-      "label": "GPA (4.0 scale)"
+      "value": "3+",
+      "label": "Years Experience"
     },
     {
       "id": "stat-3",
-      "value": "76",
-      "label": "Credits Completed"
+      "value": "5+",
+      "label": "Technical Tools"
     },
     {
       "id": "stat-4",
-      "value": "2022",
-      "label": "Hands-On Repair Since"
+      "value": "∞",
+      "label": "Problems Solved"
     }
   ]
 }
